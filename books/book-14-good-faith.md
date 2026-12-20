@@ -328,7 +328,7 @@ In the morning she cracked the old key on the anvil in the factors' hall, before
 
 The bill came to Abelard Wrenn in the ordinary way, which is to say that it took nineteen days to travel four hundred metres.
 
-It began in the Strategium, the Lord Militant's quarter of the Palace, a district of black basalt towers on the eastern slope of the Himalazian massif that housed four hundred officers of the chancery, their clerks, their clerks' clerks, the cogitator halls that did their sums and the servitor pools that carried their paper. It was paid in Administratum script, because the Lord Militant's war chest was held by the Departmento Munitorum and the Munitorum was a department of the Administratum, and so every payment the Lord Militant made over a certain size went, eventually, to the Master of the Administratum to be countersigned. It went down the Strategium's own tubes to a sorting hall, and from the sorting hall into the trunk lines that run under the Palace like the roots of a forest, and through four exchanges and a quarantine office and the Office of Disputed Precedence, and up the twelve hundred floors of the Hall of Inward Petitions in a brass canister, in a tube marked with the Master's sigil, to the room where Damaris Penhallow worked. There it went into a wire basket on the corner of a desk. Beside the desk, on a stool, sat an old clerk in a grey coat, whose work was to read what came into the basket before the Master did.
+It began in the Strategium, the Lord Militant's quarter of the Palace, a district of black basalt towers on the eastern slope of the Himalazian massif that housed four hundred officers of the chancery, their clerks, their clerks' clerks, the cogitator halls that did their sums and the servitor pools that carried their paper. It was paid in Administratum script, because the Lord Militant's war chest was held by the Departmento Munitorum and the Munitorum was a department of the Administratum, and so every payment the Lord Militant made over a certain size went, eventually, to the Master of the Administratum to be countersigned. It went down the Strategium's own tubes to a sorting hall, and from the sorting hall into the trunk lines that run under the Palace like the roots of a forest, and through four exchanges and a quarantine office and the Office of Disputed Precedence, and up the eleven hundred floors of the Hall of Inward Petitions in a brass canister, in a tube marked with the Master's sigil, to the room where Damaris Penhallow worked. There it went into a wire basket on the corner of a desk. Beside the desk, on a stool, sat an old clerk in a grey coat, whose work was to read what came into the basket before the Master did.
 
 Wrenn was seventy-eight. He had been Lord General of the Ultima march once, until the Senatorum struck him from the list, and an officer of the Guard for fifty-seven years before that, and a clerk for one month at the very beginning, at nineteen. For the past year he had been a clerk again: the Master of the Administratum's reader, on three-quarters ration and a stool. He had a black book in his coat. He had an inkpot with a brass cap. He had a cramped, old-fashioned hand that did not shake.
 
@@ -454,7 +454,7 @@ Staal rolled the bill up and gave it to the servo-skull, which took it under its
 
 * * *
 
-They loaded the cart that afternoon, four Arbites in black carapace and a servitor with tracks for legs, going along the cabinets with Penhallow's index in their hands while the Master's clerks stood back against the walls. Wrenn sat on his stool and read his basket. He read a petition from a hive governor on Halveth asking for remission of tithe because of a plague of rats in the grain silos, and a Munitorum return showing that the convoys under Article VI of the Schedule had reached the Hollins of Lannith on time for the hundred and eightieth day running, and a staff paper from the Strategium that had come to the Master only because it mentioned freight priorities.
+They loaded the cart that afternoon, four Arbites in black carapace and a servitor with tracks for legs, going along the cabinets with Penhallow's index in their hands while the Master's clerks stood back against the walls. Wrenn sat on his stool and read his basket. He read a petition from a hive governor on Halveth asking for remission of tithe because of a plague of rats in the grain silos, and a Munitorum return showing that the convoys under Article VI of the Schedule had reached the Hollins of Lannith on time for the two hundred and seventieth day running, and a staff paper from the Strategium that had come to the Master only because it mentioned freight priorities.
 
 He nearly put the staff paper aside. Then he read it, because he read everything.
 
@@ -558,7 +558,7 @@ By then Úlfa had been taken.
 
 She heard them coming down the corridor before they reached the office. Kin bulkheads are thick and Kin corridors ring, and she heard the Hearthkyn of the *Tally Stick* fighting at the third bulkhead, the hammer of their autoguns and the crack of a magna-rail rifle and men shouting in Khazalid, and then, under that, a sound she did not know: a fizzing, like fat in a pan, and then silence, and then laughter, high and delighted.
 
-She unstrapped from the chair. She stood in the red light. She thought about what a factor is supposed to do, and the guild had a form for it, as it had a form for everything. A factor in danger of capture was to break her key. She took the rod out of her slate and looked at it, the finger's length of dark crystal she had grown from her own blood seven weeks before in the vat on the forty-first deck, and understood, standing there, that breaking it would do no good at all. They had not come for her key. A key off her wrist was a twig. They had come for what the key was made of.
+She unstrapped from the chair. She stood in the red light. She thought about what a factor is supposed to do, and the guild had a form for it, as it had a form for everything. A factor in danger of capture was to break her key. She took the rod out of her slate and looked at it, the finger's length of dark crystal she had grown from her own blood eleven weeks before in the vat on the forty-first deck, and understood, standing there, that breaking it would do no good at all. They had not come for her key. A key off her wrist was a twig. They had come for what the key was made of.
 
 The door was cut open from outside, in four strokes, with a blade that went through the steel as if it were cloth.
 
@@ -1186,7 +1186,7 @@ The little bugs round it all stopped at once and fell over.
 
 The Boyz on the kroozer's back saw it. Every one of them. And they made a noise.
 
-Wurt had heard Orks make noises. They were always making noises. But this was a noise that went right through the kroozer from end to end, thirty thousand Boyz all seeing one thing at once and all wanting it again, *again*, *AGAIN*, and the deck under Wurt's feet shook with it, and the stunty gun on its lump of armour shook too, and in its welded hood the glass eye did something. Wurt could not see it. He felt it. It was like the feeling when you've eaten a squig whole and it goes down warm.
+Wurt had heard Orks make noises. They were always making noises. But this was a noise that went right through the kroozer from end to end, twenty thousand Boyz all seeing one thing at once and all wanting it again, *again*, *AGAIN*, and the deck under Wurt's feet shook with it, and the stunty gun on its lump of armour shook too, and in its welded hood the glass eye did something. Wurt could not see it. He felt it. It was like the feeling when you've eaten a squig whole and it goes down warm.
 
 "Again," said Snikkit, in the seat. He sounded surprised. "Da uvver one."
 
@@ -1196,7 +1196,7 @@ The gun went off.
 
 What the Meks said afterwards, the ones who lived, was that Orks believe things and that's what makes them true. Everyone knows that. Red ones go faster. A gun with more dakka hits more, whether or not it's aimed. A Mek who knows his shoota will work makes a shoota that works, even out of a pipe and some bits of a squig, and the same shoota in a humie's hands goes *click*. It isn't a thing you think about. It's just Orks. It's the green in the air.
 
-And the stunty gun, the brass-face gun, was a thing that wanted. And thirty thousand Orks who had just seen it pull the head off a synapse bug wanted it to do it again. And they did not just want it the way a humie wants a thing, quietly, in his head. They wanted it the way Orks want things, all together, out loud, with the whole of their green, and they wanted it to be a *proppa gun*, and they knew it was.
+And the stunty gun, the brass-face gun, was a thing that wanted. And twenty thousand Orks who had just seen it pull the head off a synapse bug wanted it to do it again. And they did not just want it the way a humie wants a thing, quietly, in his head. They wanted it the way Orks want things, all together, out loud, with the whole of their green, and they wanted it to be a *proppa gun*, and they knew it was.
 
 So it was.
 
@@ -1586,7 +1586,7 @@ I shall call one witness on the facts and then I shall argue the law. Call Sef A
 
 The *Iron Litany* lost nine thousand of her crew at Imber's Rest, in the twelve minutes before the Kin stood their guns down and the action ended. The court knows that. The court may not know why. I have the *Litany*'s log and the inquiry's findings, and I will tell you.
 
-At the seventh minute of the action, the *Litany*'s captain gave the order to come about to port, to bring her starboard broadside to bear on the T'au cruiser *Seventh Light*, which was closing on her with its great gun. It was a sound order. Her captain is a good officer. But the *Litany*, that winter, was not quite the ship she had been. Her second lieutenant, who survived and who gave evidence, told the inquiry that the starboard gun deck had been, since the autumn, in what he called *a sullen state*. The men had lost friends at Cayne. They had seen the Kin guns stopped by a factor's word on the Telmarch coast. They had heard, as men on gun decks hear everything, that the Kin could stop any gun on the march if they chose, and that the Lord Militant had bought guns from them anyway. And the starboard deck had begun, that autumn, to do a thing that the Regulations do not provide for. When an order came down the voice-pipe from the bridge, the gun-captains had begun to repeat it back, up the pipe, and ask that it be confirmed. *Bridge, Starboard Eight: confirm come about to port.* Every order. Every gun.
+At the seventh minute of the action, the *Litany*'s captain gave the order to come about to port, to bring her starboard broadside to bear on the T'au cruiser *Seventh Light*, which was closing on her with its great gun. It was a sound order. Her captain is a good officer. But the *Litany*, that winter, was not quite the ship she had been. Her second lieutenant, who survived and who gave evidence, told the inquiry that the starboard gun deck had been, since the autumn, in what he called *a sullen state*. The men had lost friends at Cayne. They had heard the Kin say, in the Telmarch broadsheets, that a factor's word could stop a Kin gun. They had heard, as men on gun decks hear everything, that the Kin could stop any gun on the march if they chose, and that the Lord Militant had bought guns from them anyway. And the starboard deck had begun, that autumn, to do a thing that the Regulations do not provide for. When an order came down the voice-pipe from the bridge, the gun-captains had begun to repeat it back, up the pipe, and ask that it be confirmed. *Bridge, Starboard Eight: confirm come about to port.* Every order. Every gun.
 
 It was not mutiny. Nobody refused. They only asked.
 
@@ -2122,7 +2122,7 @@ A. Wrenn
 
 E. Staal
 
-*Annotation in the margin, in the hand of the Master of the Administratum:* He gave it you because he wanted it read. Take him, Judge. It is the only place on Terra the chancery cannot reach. V. P.
+*Annotation in the margin, in the hand of the Master of the Administratum:* He gave it you because he wanted it read. Take him, Judge. It is the only place on Terra the chancery cannot reach. D. P.
 
 * * *
 
@@ -2202,7 +2202,7 @@ He had been in the Arbites' custody since the sixty-first day of summer, in a ce
 
 He had written in it every day in the cell. He had not much to write. On the thirty-first day of autumn the guard had brought him, forwarded from the Master's office with the Master's seal across it, a letter in a Culture post wrapper, and he had read it standing at the window, and then sat down at the table and opened the book.
 
-*What was tried: the dated disposition paper, copied exactly, and the copy sent to the enemy. By whom: A. Wrenn. How long it worked: thirty days' warning. A lift of thirty million begun. A raid on Skerry; two guns of eight; three hundred and thirty-nine of the raid dead; one man of ours dead in his seat, one taken out of it, who died. What the enemy did to stop it: nothing yet. It's crossing the gap now.*
+*What was tried: the dated disposition paper, copied exactly, and the copy sent to the enemy. By whom: A. Wrenn. How long it worked: thirty days' warning. A lift of thirty million begun. A raid on Skerry; two guns of eight; four hundred and ninety-two of the raid dead, Kroot among them; one man of ours dead in his seat, one taken out of it, who died. What the enemy did to stop it: nothing yet. It's crossing the gap now.*
 
 He had sat for some time over the last column. Then he had written under it, in the margin, in a smaller hand: *Which enemy?*
 
@@ -2244,7 +2244,7 @@ He did not speak for long. He did not need to. He spoke the way Wrenn remembered
 
 "I chose. I chose that it would not eat Imber's Rest, where a million of the Emperor's soldiers stand, and a yard that has put six cruisers back into the line since the spring, and the farms that feed the Hollins of Lannith under our own Schedule. I chose that it would not eat Telmarch again, or Cayne, or any world of ours on the march. I had a hundred and forty hulls at Imber's Rest. The sixty more that the eastern picket wanted, the T'au's road, would have come off the Telmarch coast, where they cover the transports, and Telmarch would have been the cheaper meal. My staff knew it. I knew it. The T'au know it; they say so in their letter.
 
-"So the question isn't whether the hunger was sent east. It was. It always goes somewhere. The question is whether the Lord Militant of the Ultima march owes the T'au of Kav'yen, who chose to settle two jumps from an Imperial world and have fought us across that gap for forty years, the same protection he owes the subjects of the Emperor. And I say that he doesn't. I say that every world of ours on the march is owed this before any world of theirs. I say that if I'd sent the hunger onto Telmarch to spare Kav'yen, this chamber would have hanged me for it, and should have.
+"So the question isn't whether the hunger was sent east. It was. It always goes somewhere. The question is whether the Lord Militant of the Ultima march owes the T'au of Kav'yen, who chose to settle two jumps from an Imperial world and have fought us across that gap for two, the same protection he owes the subjects of the Emperor. And I say that he doesn't. I say that every world of ours on the march is owed this before any world of theirs. I say that if I'd sent the hunger onto Telmarch to spare Kav'yen, this chamber would have hanged me for it, and should have.
 
 "I'm sorry for Kav'yen. I mean that. I've read the number. I'll read it every day." He looked at the clerk at the foot of the dais, who still held the letter. "But I'm not the hunger. I'm a wall that happens to stand where the river turns. And if this chamber wants me to be a different wall, it had better tell me which of its own worlds to put in the river."
 
@@ -2378,7 +2378,7 @@ Then Tor'ven, her Shas'ui, touched her arm, and she moved.
 
 The plan was simple, because plans that are not simple do not survive the first minute. The Kroot went first, in the sealed hides they wore in the void, along the ridge, through the work-camps and the stores and the hab-domes, to be seen. They were good at being seen. They went into the camps with their long rifles and their beaks and their feathered crests up, howling, and the yard's garrison came out to meet them, Guard and Navy armsmen and the yard's own provosts, the way a hand goes to a wasp. Behind them, in the Kroot's noise, unseen, went the stealth teams.
 
-The stealth suits of the T'au are not large. They are a little taller than a T'au in armour, and slim, and they bend light round themselves so that they are visible only as a sort of shimmer, like heat over stone, and only when they move. Ka'nai had thirty-six of them, in twelve teams of three, four teams to each battery. She went with the team for Sigma, in a suit of her own that she had not worn for twenty years, and she could feel the old ache in her left shoulder where a bolt-round had gone through it at Hesk's Crossing, as she climbed.
+The stealth suits of the T'au are not large. They are a little taller than a T'au in armour, and slim, and they bend light round themselves so that they are visible only as a sort of shimmer, like heat over stone, and only when they move. Ka'nai had thirty-six of them, in four teams of three, one to each battery and one held back. She went with the team for Sigma, in a suit of her own that she had not worn for twenty years, and she could feel the old ache in her left shoulder where a bolt-round had gone through it at Hesk's Crossing, as she climbed.
 
 They went up the ridge through the ice in the dark, unseen, while below them in the camps the Kroot fought and died.
 
@@ -2468,7 +2468,7 @@ He was quiet. Then he said, "That man asked us to let him finish."
 
 "No," said Ka'nai. "Not yet."
 
-She sat on the floor of the bay among the wounded, in the stink of burned armour and blood, with her back against the cold bulkhead, and took out her journal, and wrote in it in the plain T'au that the Fire caste used. She wrote the date. She wrote the names of the dead, three hundred and thirty-nine of them, every one, which took her until the survey hull was across the gap. She wrote that two guns of six had been destroyed on the moon Skerry. She wrote that the T'au Empire had, on this day, attacked the Imperium of Man without warning and across a border, in breach of a treaty it had signed. She wrote that she had given the order to the teams and that it was hers. She wrote down, last, the man in the seat at Battery Sigma, the one who asked to finish, and his white eyes, and that he had died on Tor'ven's shoulder looking west. She did not know his name, and wrote that she did not.
+She sat on the floor of the bay among the wounded, in the stink of burned armour and blood, with her back against the cold bulkhead, and took out her journal, and wrote in it in the plain T'au that the Fire caste used. She wrote the date. She wrote the names of the dead, three hundred and thirty-nine of the Fire and Air castes, and the hundred and fifty-three of the Kroot as the seven gave them to her, every one, which took her until the survey hull was across the gap. She wrote that two guns of six had been destroyed on the moon Skerry. She wrote that the T'au Empire had, on this day, attacked the Imperium of Man without warning and across a border, in breach of a treaty it had signed. She wrote that she had given the order to the teams and that it was hers. She wrote down, last, the man in the seat at Battery Sigma, the one who asked to finish, and his white eyes, and that he had died on Tor'ven's shoulder looking west. She did not know his name, and wrote that she did not.
 
 ## Chapter 17: Kav'yen
 
@@ -2484,13 +2484,13 @@ They were on blood keys still. The T'au had bought three hundred places in the K
 
 The Kin factor had come to Kav'yen in the spring, with the guns, as their factor under the lease, and had stayed when the Kindred sold its queue and wrote its undertaking: *a factor aboard every hull on the docket, at whatever station it may move to*. Her name was Signy Kettilsdottr. She was young for a factor and serious, with a short dark beard in two plaits and a red coat that she wore buttoned to the throat in the heat, and she lived in a room in the Earth caste's quarter of the port of Dal'kesh with a slate, a seal-case and a small iron box that she slept with under her pillow.
 
-Mu'sen had liked her at once, because she answered questions. She had asked, the first week, what was in the iron box. "My key," said Signy. "The old one, grown from me. Every Kin head on your line knows it." Then, at the end of summer, when the last Kin courier through the gap before the crossing season closed brought word that the *Fair Measure* had changed its lock to the Fane, and brought her a parcel: "And now this." She had opened her seal-case and shown Mu'sen a disc of dark crystal no larger than a coin, cut with a pattern that made Mu'sen's eyes slide off it. "It admits me to the heads on the Tal'ru line, for the autumn and the winter. When the queue comes to you, I'll go along the line and re-key every head to the Fane with it, one at a time. Fifty a day, if you give me trucks."
+Mu'sen had liked her at once, because she answered questions. She had asked, the first week, what was in the iron box. "My key," said Signy. "The old one, grown from me. Every Kin head on your line knows it." Then, at the end of summer, when the last Kin courier through the gap that summer brought word that the *Fair Measure* had changed its lock to the Fane, and brought her a parcel: "And now this." She had opened her seal-case and shown Mu'sen a disc of dark crystal no larger than a coin, cut with a pattern that made Mu'sen's eyes slide off it. "It admits me to the heads on the Tal'ru line, for the autumn and the winter. When the queue comes to you, I'll go along the line and re-key every head to the Fane with it, one at a time. Fifty a day, if you give me trucks."
 
 "And until the queue comes to us?"
 
 "Until then," said Signy, "they're on the old key. And the old key's been copied." She had closed the case. "I'm sorry. It's not my queue."
 
-Mu'sen had told her, then, about the Kin factor she had met on Fio'taun a year before, a grey woman with a beard in three knots who had watched her open a Kin head and suspend it and build a bypass round the suspension in eight minutes, and had said, *Guns we sell. The heads, we lease.* "Do you know her?"
+Mu'sen had told her, then, about the Kin factor she had met on Fio'taun a year before, a grey woman with a beard in three knots who had watched her open a Kin head and suspend it and build a bypass round the suspension in nine minutes, and had said, *Guns we sell. The heads, we lease.* "Do you know her?"
 
 "Úlfa Brenning," said Signy. She had looked at the floor. "Everyone knows her now."
 
@@ -2552,9 +2552,9 @@ She heard it first. The battery at the throat of the Sel'na pass, which had twel
 
 When she got there, the twelve lenses on the twelve heads were red. The battery's crew, Fire caste and Gue'vesa, were standing round the guns with their hands at their sides, staring at them. Beyond the battery the pass was filling.
 
-Suspended. She knew the word; she had been in the room on Fio'taun when a Kin head suspended under her hands, and she had built the bypass. So she did it again. She did not open the head. The bypass she had designed on Fio'taun, the eight-minute bypass, which every sept had now because she had published it, did not touch the head at all: it ran a lead from the battery's drone, round the dead head, into the gun's traverse, so that the gun took its range from the drone and asked the head nothing. She ran the lead and made it fast. The lens stayed red. The gun fired. Eight minutes. Then the second head. Eight minutes. Then the third.
+Suspended. She knew the word; she had been in the room on Fio'taun when a Kin head suspended under her hands, and she had built the bypass. So she did it again. She did not open the head. The bypass she had designed on Fio'taun, the nine-minute bypass, which every sept had now because she had published it, did not touch the head at all: it ran a lead from the battery's drone, round the dead head, into the gun's traverse, so that the gun took its range from the drone and asked the head nothing. She ran the lead and made it fast. The lens stayed red. The gun fired. Nine minutes. Then the second head. Nine minutes. Then the third.
 
-The pass was filling. Twelve guns, eight minutes each. Ninety-six minutes. She did not have ninety-six minutes. She did it anyway, because there was nothing else to do, with the beasts coming up the pass towards her and the Fire caste on the battery's parapet firing their carbines into them; and she found, as she worked, that her hands were steady, and she recorded that, because she was a little ashamed of it.
+The pass was filling. Twelve guns, nine minutes each. An hour and forty-eight minutes. She did not have an hour and forty-eight minutes. She did it anyway, because there was nothing else to do, with the beasts coming up the pass towards her and the Fire caste on the battery's parapet firing their carbines into them; and she found, as she worked, that her hands were steady, and she recorded that, because she was a little ashamed of it.
 
 The pass held. Barely. Four of the twelve were firing again when the tide reached the battery, and four were enough, with the carbines, with everything.
 
@@ -2708,7 +2708,7 @@ Every man in the drawing mills of the eastern binding halls is the property of t
 
 To me.
 
-The man from Varnmere was paid. Every man was paid. Their wages came to me, a little each week, as a rebate on my department's labour, and I had used them, without ever reading the line they were entered under, to buy crates and keys and living maps and cages. I had stood in the third hall in the summer and told myself, and told whoever might read this, that he was paid, and that I had signed for it, and that he knew it. He did know it. He had been told he was paid. He was fed and housed, and in a drawer somewhere in the drawing mills of the eastern binding halls there was a docket with his name on it and my signature and a sum, and the money was mine.
+The man from Varnmere was paid. Every man was paid. Their wages came to me, a little each week, as a rebate on my department's labour, and I had used them, without ever reading the line they were entered under, to buy crates and keys and living maps and cages. I had stood in the third hall in the spring and told myself, and told whoever might read this, that he was paid, and that I had signed for it, and that he knew it. He did know it. He had been told he was paid. He was fed and housed, and in a drawer somewhere in the drawing mills of the eastern binding halls there was a docket with his name on it and my signature and a sum, and the money was mine.
 
 "You see," said the clerk, without any expression in its voice at all, "that the account balances."
 
@@ -2922,9 +2922,9 @@ Four thousand three hundred and twelve heads on the march. Most of them amber: i
 
 On the twelfth day of winter she went to Sindri Kolsson in the factors' hall and put her undertaking on his table.
 
-It was the guild's form, on a slate, with her mark at the foot of it, knotted, as she had signed it in the spring across Sindri's desk. *A factor aboard every hull on the docket, at whatever station it may move to, until the work be done.* Under it ran the docket, the list of the Imperium's installations whose heads she had taken on, by the place in the queue that the Lord Militant had bought. Under it ran the docket, every Imperial installation on the front, down to the yard on Skerry.
+It was the guild's form, on a slate, with her mark at the foot of it, knotted, as she had signed it in the spring across Sindri's desk. *A factor aboard every hull on the docket, at whatever station it may move to, until the work be done.* Under it ran the docket, the list of the Imperium's installations whose heads she had taken on by the place in the queue that the Lord Militant had bought, every Imperial installation on the front, down to the yard on Skerry.
 
-"The work's done," said Sindri. He had his two sticks against the table and his hands flat on it. "Done twice. Every head on the docket is on the Fane. Gudrun did Imber's Rest in the autumn, after the battle, and Thrain did the *Ermengard* and the *Reckoning* in their slips. It's closed, Úlfa."
+"The work's done," said Sindri. He had his two sticks against the table and his hands flat on it. "Done twice. Every head on the docket is on the Fane. Gudrun did Imber's Rest in the autumn, after the battle, and Thrain, borrowed from the Arkanyst, did the *Ermengard* and the *Reckoning* in their slips. It's closed, Úlfa."
 
 "Not Skerry," said Úlfa.
 

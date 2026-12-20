@@ -887,3 +887,89 @@ Terra (Palace, Sanctum, Petitioners' Way, Lion's Gate, Eternity Gate, Procession
 **Ships:** *Fair Measure* (Stronghold), *Ore-Wolf* (lost), *Second Opinion*, *Price Named* (Bastions); *Lord Eschar*, *Reckoning of Ultima*, *Steadfast Ermengard*, *Iron Litany*; *Ten Thousand Mornings*, *Seventh Light*; *Arithmetic Is Not A Personality*, *Second Sight*; Titans *Patience of Iron*, *Fides Industriae* (destroyed), *Ash Hound*, *Quiet Bitch*.
 **Places:** Merren's Reach, Saltgate, Gall (Upper, Lower), Sallow Fold, the Long Wire, Corley's, Fourteenth Ford, the Shambles, Ennet's School; Cayne Secundus, Port Varro, the Ninth Dock; Cardo Marr, Ossmark; Hesper's Anvil; the Teller Crossing; Skerry; Reed Cross; the Ystre sept; the Hall of Inward Petitions, the Archive of Settled Questions, the Chamber of the Twelve, the Strategium, the Postern of Saint Drusus; the Street of Small Mercies (Null City).
 **New collisions to avoid adding to:** Ystre sept / Ystre camps / Ystra; Snikkit / Nikkit; *Steadfast Ermengard* / *Steadfast*; Roke / Roake / Rook; Hesper's Anvil / Hesper Lane; Sen / Senn / Senbi / Senne; Adela / Ada; Ferrow / Ferrin, Ferrant / Ferro; Dal'ryn / Dal'ra / Dal'yth; the Fane / Edwy Fane.
+
+---
+
+## 8. Book Fourteen: new cast, and updates to the live cast
+
+> Source: a full read of `book14/ch01–ch20.md` and its Notes (see `book-14-digest.md`). Book Fourteen runs from spring 409 to about the 60th day of winter, **Year 409**. Format as section 1. "(inferred)" marks what the text does not state.
+
+### 8.1 The Eye
+- **Ashlar** (POV c1, c18, first person).
+  - **Who.** Engineer (not a Warpsmith: "the kind of flattery that gets a man flayed") of the eastern binding halls of the forge **Ghorrax Vane**, 270 years there; much of him replaced "a joint at a time"; wears a mask; hands with too many joints (c2, c12, inferred to be his). Invented the **Eye pattern** ("I gave it a want"). Identified with B13's **gentleman from the forge in the Eye** (red velvet coat, brass mask; inferred from c12 and c18).
+  - **Voice.** Courteous, vain, exact, proud of honesty: "I am honest even when it costs me." "You can see that he is paid." Unreliable about himself until the Counting Floor reads him his wages.
+  - **Wants.** "to be the thing that works."
+  - **Status.** Bound as the seat of his own kept head, "a seat that lasts", for the Lord Militant; for sale (Notes). Not a person any more (inferred).
+- **Gorrund Thale.** Warpsmith, master of the eastern binding halls; 3 m; armour part of him for 600 years; eight mechatendrils (probe, cutting head, seven-fingered manipulator, censer); voice "comes up through the floor". Approves and disapproves the same way, by saying nothing and going away; "Where it is going, Ashlar, there is no Warp." Alive.
+- **The Forge-Master** (no writable name) and the **4,000 clerks of the Counting Floor** ("They are not men").
+- **The man from Varnmere.** Hive-ganger, Hollow Sun slave, first seat; "Sir?" Fate unknown.
+- **The man with no face** (c9). Hood, brass grille, hot iron and sweet rot; sold the Orks the gun. A Dark Mechanicum broker (inferred).
+
+### 8.2 The Kin
+- **Úlfa Brenning** (existing; now POV c2, c4, c8, c20).
+  - **Who.** Factor, **61** ("young for a factor"), 30 years at the lease board; grey beard in three knots, her mother's way; red coat. Took the front of the sold queue; re-keyed 1,040 heads; taken in the Corvid Drift; bled seven times; wrote the unknotted ransom letter; sold at twenty souls; bought back by Assay.
+  - **Voice.** Plain, exact, guild cant. "A market is for things people can do without." "Kin do not say good faith… Kin say *nothing on top*." "It doesn't say she wins." "I'm not threatening you. I've no lever."
+  - **Wants.** The form kept, whatever it costs her.
+  - **Status.** Alive; left arm ruined ("knotted and black"); keeps her dead key; repossessed the six Eye heads.
+- **Sindri Kolsson.** Factors' master 40 years; two sticks; reads like a bill of lading. "She lost that vote. She was right." Alive.
+- **Dagny Torsdottr.** Tired grey factor of the Skerry squadron (c6). Alive.
+- **Hallbera.** Grey Brôkhyr, master of the hauler *Tally Stick* (c4). Fate not stated.
+- **Signy Kettilsdottr.** Young, serious factor at Kav'yen; short dark beard in two plaits; red coat buttoned to the throat in the heat; old key in an iron box under her pillow. "I'm on the docket for yours. Hold the truck." Re-keyed under fire; wounded in the leg. Alive.
+- **Gudrun.** Factor; re-keyed Imber's Rest after the autumn battle (c20). Alive.
+- **Thrain.** c20 has him re-key the *Ermengard* and the *Reckoning* as a factor; B13 made him an Arkanyst evaluator (see `book-14-digest.md` §8.15).
+- **The old Kin reader.** Of a lesser Kindred; bent, beardless; Vaszhar's reader; saw the undone knots and said nothing: "It's what I'd have written." Alive in the coven.
+- **The *Hearth of Asgrim*'s delegate.** Young, a factor's red badge; refused the Fane lock: "We do not wish ours to become it."
+- Updates: **Ragna** (POV c10): "She's asking us to make her cheap"; proposed the Fane lock; "You've killed her." "Yes." **The Kâhl**: named the costs; gave up the lever; "I decided it"; withdrew the Oathband from the outer moons. **Assay**: carries no key ("I have no blood to grow one from"); bought Úlfa through a proxy. **Orm**: won the queue vote, lost the lock vote. **Gylfi**: Evaluator on *Price Named*; "I was just owed." **Ystra**: holds the seals; "*I have been bought once*"; suspended and lifted the Imperial front unasked. **The factor of the *Hearth of Asgrim***: dead.
+
+### 8.3 Imperium
+- **Piers Tarrant** (POV c7, c13).
+  - **Who.** Senior loader, Port Seventeen, *Steadfast Ermengard*; **54**; thirty years on the gun; from the Tarrants of **Vessary Minor**, three generations aboard. Hands "the size of a shovel" that do not shake.
+  - **Voice.** Few words, deck plain. "We're not taking the ship. We're asking. You only get to ask if you're still the crew." "I'll load. That's what I'm for. Ask me after." "I want to feed one that doesn't feed on me."
+  - **Wants.** Honest guns; his son out of the seat.
+  - **Status.** Sentence commuted by Vey to service on the guns for life; refused Polished's asylum; hauled Abara's rope. Alive, on the port deck.
+- **Wil Tarrant** (POV c19). **19**; loader, dorsal magazine; big, shaved head, big hands. Eyes brown, grey, then white. Seat-man on days 13–16 of the autumn battle ("It liked me"); posted to Battery Omicron; "I'm crew too." Freed by Úlfa; eyes white for life. Alive.
+- **Callum Strake.** Master's mate, Port Nine; could write; drew up the petition; claimed sole authorship at the gallows; "Is the gun primed?" **Hanged** 39th winter 409.
+- **Sef Abara.** Powder-hand, Port Seventeen; 18; pressed ganger from Vessary Minor ("He hit my sister"); "Let them try"; refused asylum to see "what it felt like to say it". **Hanged** 39th winter 409.
+- **Commissar Lusk.** The *Ermengard*'s; shot a loader on Port Three the year before; did not draw on the cheering deck. Alive.
+- **Rear Admiral Maud Garroway.** Commands the Skerry yard; big, slow, grey; forty years of ribbons; polite "to the letter"; President of the court; released the six heads. Alive.
+- **Fleet Advocate Mabyn Ludd.** "You cannot have a Navy that asks." Alive.
+- **Lieutenant Corin Asche.** Third of the *Ermengard*; long jaw, ink on his fingers; friend of the prisoners; told Piers the truth unasked. Alive.
+- **Inquisitor Sabeth Orlay.** Ordo Malleus; long grey coat, black gloves, cropped hair, silver rosette; a surgeon's look; retinue of twelve; cannot act without proof. "You don't need proof. You only need a lease." Alive.
+- **Judge Emmerich Staal.** Adeptus Arbites, Grand Provost Marshal's office; short, heavy, square pale tired face; servo-skull with a red eye; "I've brought a cart." Read all of Wrenn's book; arrested Tennick. Alive.
+- **The *Ermengard*'s seat-men and deck:** **Ned Bell** (white-eyed, alive, knows no one), the younger Bell, **Pruett** (dead), **Dunstan** (dead), **Cardew**, **Pallister** (22; dead in summer), **Kemp's father** (capstan), **Moss** (bosun's mate, Port Nine).
+- **The buyer's man.** Bald, well-fed, Navy accent; Vey's agent at Ghorrax Vane and in the Long Room. Alive.
+- Updates: **Wrenn** (78; POV c3, c15): handed Staal the bill and the book; in Arbites custody since the 61st of summer; "*Which enemy?*"; witness against Tennick. **Penhallow**: "Take him, Judge"; "After the bread." **Vey**: "I built a dam"; "I'm a wall that happens to stand where the river turns"; won the vote, lost Mars, the priests and the convoys. **Tennick**: arrested. **Roke**: declined again; voted proved. **Corvina-12**: on Terra in person; lost by one vote; withdrew Mars from the march.
+
+### 8.4 T'au
+- **The Aun'tel Moro.** Governs the sept of Kav'yen; not old for an Ethereal; calm long face; "listened as though listening were a thing that could be done well or badly". "Go. I will answer for it." "You built a dam and called it a wall." Alive.
+- **Kor'el Sha'ru.** Old Air caste commander of the Kav'yen port lift; asked Mu'sen for 200 drones. Alive.
+- **Davin Marle.** Gue'vesa line-tech, two years with Mu'sen; wife and daughters on an Imperial world; laid suspensions by touch with a forged key ("They've got my girls"). **Shot dead** by Mu'sen.
+- **The Kroot shaper.** Calm, counting; "Record that we were paid." **Died** on the crossing; seven of his kindred went home to Pech.
+- Updates: **Ka'nai** (POV c16): led the Skerry raid; letters to Wrenn; wrote 339 names. **Fio'la Mu'sen** (POV c17): built the Tal'ru line; chose the blinded ground; holds Signy's box. **Tor'ven**: wounded at Skerry, alive.
+
+### 8.5 Orks
+- **Wurt** (POV c9). The grot "who could do business"; a humie officer's hat with a gold bird ("Kaptin Wurt"); bought the marque and the gun. Alive.
+- **Big Mek Gitsnag.** Door-sized, burnt; a claw for a left hand and spinning tools for a right; stopped the gun by making the Boyz shut up. Alive. **Sounds like Grotsnag: do not reuse.**
+- Update: **Snikkit** sat in the seat unharmed and now guards the boxed gun.
+
+### 8.6 Drukhari
+- **The Haemonculus Vaszhar**, Coven of the Patient Hand, the Sorrowing Reach. Tall, thin, leather apron, a spine "like a string of pearls", too many fingers, a white wax face with "a small, kind, attentive mouth"; talks while he works. "One learns." Alive.
+- **The House of the Quiet Scale**: its crier (tall, in silver), clerk and attendants.
+- **The Varrick woman.** A Rogue Trader's agent of the Varrick house; bought Úlfa for Assay.
+- Update: **Ilnathe** (POV-adjacent c8, c12): "I'm a factor too, Kin"; waived the reserve; returned the dead key.
+
+### 8.7 Updates to the live cast at the end of B14 (Year 409)
+- **Polished** (POV c6): inspected the *Ermengard*'s directors and printed "nothing I can name"; a Quint broker sold a twelve-word extract; offered asylum in the brig. Went to Kav'yen.
+- **The *Late Bloomer***: asked the Kindred to hold its keys and was refused (the grudge count for Gylfi's making struck); sent the decoy note; proposed the Kav'yen lift.
+- **Szeras** (POV c5, c12): proved the lesser prefer; did not bid on Lot 12; recovered 30 kg. **Imotekh**: "And so I shall have them cut." **Neshak**: the shard "*is beginning to be hungry*".
+
+### 8.8 Names added in Book Fourteen (add to section 6)
+**Eye:** Ashlar, Gorrund Thale, the Whelp, the Forge-Master; Ghorrax Vane, Port Ylse, Varnmere.
+**Kin:** Sindri Kolsson, Dagny Torsdottr, Hallbera, Signy Kettilsdottr, Gudrun; ships *Tally Stick*, *Brimstone Tithe*.
+**Imperium:** Piers and Wil Tarrant, Callum Strake, Sef Abara, Lusk, Maud Garroway, Mabyn Ludd, Corin Asche, Sabeth Orlay, Emmerich Staal, Ned Bell, Pruett, Dunstan, Cardew, Pallister, Kemp, Moss; Vessary Minor, Halveth, Pellas, Brack, Severn, Batteries Sigma, Tau and Omicron, Slip Six, the Office of Disputed Precedence.
+**T'au:** Moro, Sha'ru, Davin Marle; Kav'yen, the Tal'ru hills, Dal'kesh, the Sel'na and Tor'ka passes, Pech.
+**Orks:** Gitsnag; Da Gutbusta, Da Uvver Gutbusta.
+**Drukhari:** Vaszhar, the Coven of the Patient Hand, the Sorrowing Reach, the House of the Quiet Scale, the Long Room; the Varrick house (Rogue Trader).
+**Necrons:** Uzhet, Kheb (dolmen gate).
+**Others:** House Vrask (Navigators, extinct); the Corvid Drift.
+**New collisions to avoid adding to:** Gitsnag / Grotsnag; Corin Asche / Corvin Ashe / Aske; Davin Marle / Prudence Marl; Pellas / the Pell cluster; Vaszhar, Varrick, Varnmere, Vessary, Vrask (the V- names); Sha'ru / Sha'vor; Strake / Strade / Strell; Orlay / Orla / Orlan; Thrain (evaluator in B13, factor in B14).

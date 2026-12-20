@@ -88,3 +88,15 @@ Use, change or ignore these.
 - Repeating the endings of Books Three to Five, where a humble person says a true thing and the vast thing pauses. That has been done well three times. This book needs consequences that a kind sentence cannot fix.
 - Everyone speaking in the same wry, short, wise sentences. The T'au, the Necrons and the High Lords need voices of their own.
 - Replacing people with maps.
+
+## Addendum: state of play when Book Fifteen opens (end of Year 409)
+
+> Added after Book Fourteen. The page above describes Book Six's opening and is kept as it was; for Books Thirteen and Fourteen see `book-13-digest.md`, `book-14-digest.md` and `series-ledger.md` §16–17.
+
+- **The Kin.** Every *Fair Measure* head on the Imperial front now answers to the Fane, Ystra; the T'au heads are still on old blood keys until spring 410, and the old keys are "everybody's now". In winter Ystra **suspended the Lord Militant's whole front within an hour, unasked**, and lifted it over twenty days in no readable order. The Kâhl no longer holds that lever. Two thirds of the debt fall due in spring 410. The Ymyr Conglomerate is splitting over the *Hearth of Asgrim*.
+- **The Imperium.** Vey's fortress at Imber's Rest held and **sent the hunger east onto the T'au** ("a dam", not "a wall"). He won the Senatorum vote but has lost Mars's spares and adepts, the Ecclesiarchy's blessings and his convoy priority ("after the bread"). Tennick is arrested; Wrenn is the Arbites' witness; Inquisitor Orlay wants "*Eye pattern*" said under oath. On the *Ermengard* two mutineers were hanged and the ropes still hang over every breech.
+- **The Eye.** Ghorrax Vane sold eight daemon-bound Kin guns that feed on their gunners in the hunger's shadow. Two were destroyed and six repossessed by the Kin. One is boxed in an Ork kroozer at Cayne, and one, with the forge's own engineer as its seat, is for sale.
+- **The T'au.** Kav'yen's southern continent is lost (84 million dead, 30 million lifted); its north is digging a line. The T'au openly broke the Schedule by raiding Skerry.
+- **The Necrons.** Living metal refuses the Warp untold; Imotekh will line every hull and tomb with it and **cut the lesser**, the fourth gallery first. The shard is "*beginning to be hungry*".
+- **The Culture.** It asked the Kin and was refused; it lifted one child in forty from Kav'yen; Polished cannot see into the Warp and prints that she cannot.
+- **Traps added.** Do not repeat the counterfeit-and-re-key plot, the mutiny-and-court shape, the seat-man with white eyes, or the Culture asking and being refused. The **body** of the hunger, the piece, the guest and the Second Gate are still untouched.

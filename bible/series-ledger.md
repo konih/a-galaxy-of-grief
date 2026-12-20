@@ -767,3 +767,62 @@ Distances are rarely given. Directions are as stated, otherwise (inferred).
 ### 16e. Space battles added (avoid repeating their shapes)
 - **Imber's Rest, 4th day of midwinter 408** (B13 c17). Told as a bridge log with three clocks from a third party's bridge. Sold weapons fire on an evacuation. The seller suspends them head by head and the last beam gets through. One captain declines the shot, and a published enemy improvement guts a Lunar. The decisive act is **switching a weapon off**.
 - **The *Ore-Wolf***, 2nd day of late summer 408 (B13 c6, as a manual entry): a field eaten in 11 s and controls killed along the field. **Reported, not shown.**
+
+---
+
+## 17. Book Fourteen additions (Year 409)
+
+> Source: `book-14-digest.md` (all of B14 read). This section adds to section 16; it supersedes nothing above except where it says so. B14 puts **Chaos** on the page as a point of view for the first time (a Dark Mechanicum engineer in the Eye, c1, c18).
+
+### 17a. Changes to existing powers
+- **The Kin.**
+  - The forged key forced a **re-keying of every head**: the queue was **sold** (260–130); the Lord Militant bought the first **2,000** places, the T'au the next **300** at a tenth of the price (c2).
+  - After the Haemonculi bled a second factor (Úlfa), the *Fair Measure* **re-keyed to its Fane** (340–38): factors carry seals, not keys, and every suspension goes through Ystra. **The Kâhl has given up the power to stop guns in battle** (c10).
+  - The ***Hearth of Asgrim*** refused; **the Ymyr Conglomerate is breaking** (six Kindreds; "said in iron" by autumn, c10).
+  - Grudge in iron **against Ghorrax Vane** (price: the twelve heads returned, what was put in them unmade). Úlfa **repossessed six** under Clause 4 (c20).
+  - The Culture grudge: the count for **Gylfi's making is struck** (the *Late Bloomer* asked and was refused); the count for **his death stays open** (c10).
+  - In winter, **Ystra suspended the Lord Militant's whole front within one hour, unasked**, and lifted it over twenty days in no readable order (c20).
+  - The debt: two thirds still due in spring 410.
+- **Imperium.**
+  - **Vey** bought **eight Eye-pattern guns** through Quint ("*ancillary, eight units, Eye pattern; service rod, one*") under the open requisition (c3). He chose **Option A**, withdrawing the eastern picket; the swarm broke on Imber's Rest for 16 days and **turned east onto the T'au** (c13, c14).
+  - **Senatorum, late autumn 409**: Corvina-12 **in person**; her motion to withdraw "*unlicensed patterns… of non-Martian derivation*" **failed by one voice**. Mars then **withdrew its spares and all enginseers and tech-adepts from the march**; the Ecclesiarchy will exorcise one ship a week per squadron and bless no guns until then; Penhallow's freight order puts the Skerry yard "**after the bread**" (c15).
+  - **Tennick arrested** by the Arbites; **Wrenn** is in Arbites custody as witness (c14, c15).
+  - **Inquisitor Sabeth Orlay** (Ordo Malleus) on the march with a retinue of twelve; cannot act without proof (c6, c15, c20).
+  - **The Navy**: the **port-battery mutiny** on the *Steadfast Ermengard* (59th summer): petition for "honest guns", ropes over the breeches; court-martial; **Strake and Abara hanged** (39th winter); Piers Tarrant's sentence commuted to service on the guns for life (c7, c11, c19). The Skerry yard: **14 slips**, two million workers, **six cruisers** returned to the line since spring (c6, c15).
+- **The Culture.** Polished inspected the Eye guns and could name nothing (c6). The *Late Bloomer* **asked to hold the Kin's keys** and was refused (c10). The Conference lifted about **12 million** children and carers from **Kav'yen** (one in forty), the *Steady Hand* coming while voting against (c14, c17). Polished offered asylum to the mutineers; all refused (c19).
+- **T'au.** Wrenn's leak of the disposition paper (c14) led to the **lift of Kav'yen** (1.4 billion; 30 million lifted) and **Ka'nai's raid on Skerry** (2nd autumn 409; two of six Eye guns destroyed; 61 of 400 and 7 of 160 Kroot returned), an admitted breach of the Schedule (c16). **Kav'yen's southern continent fell** after 23 days (84 million dead); its north is digging a line (c17). An Imperial agent laid forged Kin suspensions on the Tal'ru line by touch (c17). The Aun'tel **Moro**: "You built a dam and called it a wall" (c14).
+- **Necrons.** The Hollow Sun **raided Uzhet** and cut **40,000 lesser** for sale (c5). Szeras proved that living metal **refuses the Warp untold**; Imotekh ruled the lesser **a ward against the Warp** and **"the most valuable material the Sautekh possess"**: every hull, gate and tomb to be lined; **the lesser will be cut**, the fourth gallery first (c12). The shard says it is "*beginning to be hungry*" and feels "*a thing that is all want and has been put in boxes*" (c5).
+- **Drukhari.** Corsairs of the Hollow Sun (shadowfields, dark lances, a **Torture-class cruiser** with impalers) took a Kin factor in the Corvid Drift (c4). The Haemonculus **Vaszhar** grew a second key from her blood (c8). **The House of the Quiet Scale** in Null City sold her for twenty souls and Uzhet's metal as a cage for 10,000 (c12).
+- **Orks.** Zogrod's kroozer on the Cayne flank bought an Eye gun; the Boyz' Waaagh fed it and it would not stop; Big Mek **Gitsnag** silenced the Boyz and boxed it (c9).
+- **Chaos.** **Ghorrax Vane**, a hell-forge in the Eye (seven flues, soulforge bells, Defilers and Forgefiends in pens; the Counting Floor; the Forge-Master; the Warpsmith **Gorrund Thale**). It bought the forged key with a living map, made the **Eye pattern**, sold eight to the Lord Militant, and bound its own engineer as "a seat that lasts" (c1, c18).
+- **The swarm.** At Imber's Rest in autumn 409 (main body, at least 40 heavy bio-ships, **feeding ships** with tendrils): it grew **decoy lobes** against the Eye guns in eight days, lost about a quarter of itself, and **turned east** across the unguarded gap onto **Kav'yen** (c13, c17). "It can't learn a want. It can learn what you want." (*Late Bloomer*, c13).
+
+### 17b. Technology added in Book Fourteen
+| Tech | Owner | Notes |
+|---|---|---|
+| **Eye pattern** (Kin Revision C head with a lesser daemon bound through the lens) | Ghorrax Vane → Vey (8), Orks (1), Ashlar (1) | Ranges by wanting; finds the ganglion through any coat; the **aperture** feeds it on the Warp; in the shadow it feeds on a **seat-man** (1 per gun per 3 days; eyes go grey, then white). Spoofed by decoy lobes from day 8. Two destroyed by the T'au; six repossessed by the Kin (c1, c6, c13, c16, c18, c20) |
+| **Fane lock and seal** | Kin (*Fair Measure*) | Sockets cut to Ystra's read-line signature; a seal admits one factor to one installation for one season; every lift and lay answered by Ystra, in days, out of order; "the grandmother" plate on the board (c10, c17, c20) |
+| **Blood key, re-keying by touch** | Kin | Grown overnight in the vats; lifts and lays; 50 heads a day at a depot, 20 minutes a head in the field; a factor's blood opens every head she has keyed (c2, c4, c8) |
+| **Range-mark ladder** | Kin | Hand-cut at Ymyr on a jig remade every hundred heads; identifies a head (c2) |
+| **Living metal as a Warp ward** | Necron | Closes any opening to a bound Warp thing within about two minutes, untold, against instruction; the thing starves and dies (c12, c18) |
+| **Stasis sarcophagi** | Necron → Drukhari (one) | Time does not pass inside; a Drukhari in one need not feed (c5, c12) |
+| **Shadowfield, dark lance, impaler** | Drukhari | Field fails below about half speed; wakes in dust; impalers 100 m, barbed, hollow (c4) |
+| **Decoy lobes** | The swarm | Nerve-filled sacs on stalks that read as synapse-forms to the Eye guns (c13) |
+| **The Ork boxed gun** | Zogrod's Orks | An Eye gun fed by Waaagh; will not stop while Orks want; iron box 1 m thick (c9) |
+| **T'au planetary line and lift** | T'au (Kav'yen) | 2,060 guns over 640 km ranged by 800 drones; Mu'sen's eight-minute bypass; gravitic cradles; lighters of 200 every three minutes (c17) |
+| **Stealth suits, Orcas** | T'au | Light-bending shimmer; unpowered drops (c16) |
+
+### 17c. Places added in Book Fourteen
+- **The Eye:** **Ghorrax Vane** (a forge on a continent of black glass; seven flues; soulforge bells; pens on the eastern side; the third hall; the range, 12 km; the **Counting Floor**); **Port Ylse** on its southern shore.
+- **Commorragh:** the **Sorrowing Reach** (lower spires; the **Coven of the Patient Hand**); **Null City**'s **House of the Quiet Scale** and its **Long Room**.
+- **Ultima march (Imperial):** **Skerry** in detail (14 slips; Slip Six; the southern ridge Batteries **Sigma**, **Tau** (destroyed), **Omicron**); the moon **Pellas** (three batteries); the outer moon **Brack**; the gas giant **Severn**; the Telmarch depot in a dead rolling mill; **Vessary Minor** (the Tarrants' hab-stacks); **Halveth** (a hive world in a petition); **Varnmere** (a hive world).
+- **Between:** the **Corvid Drift**, a dust lane two light-years long along the shadow's edge.
+- **T'au:** **Kav'yen** (sept world, 1.4 billion; southern continent with the **Tal'ru hills**, six sky-ports including **Dal'kesh**, the **Sel'na** and **Tor'ka** passes; the northern continent now digging a line); **Pech** (a Kroot world).
+- **Necron:** **Uzhet** (a gallery world 200 light-years east of Thekhet, on the rim of the dead country; 40,000 lesser cut); the hall under the Thekhet plateau; Sekhemet's vaults; the **dolmen gate at Kheb**.
+- **Terra:** the **Office of Disputed Precedence**; the Grand Provost Marshal's fortress on the Palace's southern slope; the Hall of Inward Petitions given as "twelve hundred floors" (against 1,100 in 16d; see `book-14-digest.md` §8.12).
+
+### 17d. Space and ground battles added (avoid repeating their shapes)
+- **The Corvid Drift**, 62nd summer 409 (c4): corsairs under shadowfields betrayed by wakes in dust; impaler boarding; an integrated hauler stops dead, an isolated Bastion turns on its drive and forces the cruiser out of hiding. Seen from a locked office on a slate.
+- **Imber's Rest, autumn 409** (c13): sixteen days heard from a gun deck through the voice-pipe and the hull; a superweapon spoofed by decoys; the enemy turns elsewhere.
+- **The Skerry raid**, 2nd autumn 409 (c16): a stealth strike on a yard; the target is a seat-man asking to finish.
+- **Kav'yen**, autumn 409 (c17): a planetary line held 23 days, undone by borrowed drones and a traitor's touch, while a lift runs.

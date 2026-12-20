@@ -289,3 +289,25 @@ The order is value to a reader per hour of editing. "Edit" means a sentence-leve
 ---
 
 **What I did not verify.** Items marked [D] were not re-grepped: about 55 of the 89 contradiction rows, mostly in B1–B8 and the B9 genealogy. Three items could not be found by grep and may already be fixed: C07 (B10 c11 Tawy), C19 (Imotekh "in court") and C61 (Solace's "sixty-one" in B5). Every [C] canon claim (Lunar-class crews, T'au lifespan, hive and Terra populations, GSV sizes, agri-world mechanisation, Waaagh! sizes) is from memory and should be checked against a source before an edit relies on it. The catalogue-line count is a heuristic. I did not read the books end to end; scale entries come from a keyword grep (327 hits read in full), so an undersized number phrased without those keywords may have been missed.
+
+---
+
+## Book Fourteen (added 2026-12-20, after the Book Fourteen digest)
+
+Fixed in the text and artifact on 2026-12-20:
+- c14: Penhallow's initials changed to "D. P.".
+- c20: the duplicated docket sentence removed.
+- c15 and c16: the raid dead now count the Kroot (339 Fire and Air caste plus 153 Kroot, 492 in all).
+- c16: the teams now number four, one for each battery plus one held back.
+- c3: eleven hundred floors, as in Book Thirteen; convoys on time for the 270th day running.
+- c9: twenty thousand Orks, not thirty.
+- c11: the *Litany*'s men had heard the Kin claim a factor's word could stop a gun; they had not seen one stopped.
+- c15: two years of war across the gap, not forty.
+- c17: the bypass takes nine minutes, as in Book Thirteen; the last courier came "that summer", without the crossing season.
+- c4: Úlfa's key was grown eleven weeks before the Drift, which puts it in late spring.
+- c18: Ashlar's third-hall visit moved to spring.
+- c20: Thrain is the borrowed Arkanyst.
+
+Still open:
+- **B14-1.** Szeras leaves in summer and is home on "the fortieth day", yet the Null City sale comes after the Fane re-key news of about the 90th of summer. It is tight but not impossible. The fix is to have the sale postponed, or to have Szeras wait in Null City.
+- **B14-2.** Signy's Fane seal reaches Kav'yen "at the end of summer", only days after the Fane vote. The fix is to say the seal was cut before the vote.
