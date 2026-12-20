@@ -311,3 +311,20 @@ Fixed in the text and artifact on 2026-12-20:
 Still open:
 - **B14-1.** Szeras leaves in summer and is home on "the fortieth day", yet the Null City sale comes after the Fane re-key news of about the 90th of summer. It is tight but not impossible. The fix is to have the sale postponed, or to have Szeras wait in Null City.
 - **B14-2.** Signy's Fane seal reaches Kav'yen "at the end of summer", only days after the Fane vote. The fix is to say the seal was cut before the vote.
+
+## Book Fifteen (added 2026-12-21, at drafting)
+
+Fixed before release (from an early read and two draft critics):
+- c01: the re-keying moved to the summer of 409; the feedstock payment to the autumn of 408; the slate bought before the commission; Úlfa's arm damaged, not lost; the commission now lets the factor take orders for the Kindred's work.
+- c03: Book Fourteen's petition wording ("We ask for honest guns"); the strip falls before the bosun's word.
+- c05: Navigator Houses ended by the Navis court ruling (B6 c19), not by the Warp going quiet.
+- c07, c08, c15: dates aligned to a seven-day week with Fridays on days 4, 11, 18, 25, 32, 39; the Night (38th) is a Thursday.
+- c11, c18, c20: auction total, refit advance (2.6 units plus 0.4 from the teeth), the chancery releasing custody of the contents.
+- c14: the lifter carries the gun on welded skids (the box plates stay on the beach); the airlock geometry.
+- c20: the Fane is the sphere at the *Fair Measure*'s heart, not a rock gallery.
+
+Still open:
+- **Bible.** `book-14-digest.md` says thirty thousand Orks at Cayne; Book Fourteen's text says twenty thousand. Book Fifteen follows the text. The digest should be corrected.
+- **B15-1.** The weights of the vault (11 t 4 cwt at the start, 10 t 6 cwt sold at the end, about 806 kg pledged, and Wurt's three tonnes) are not reconciled item by item.
+- **B15-2.** Crisp's decision to shut the lower door rests on one false report from the Market; a reader may still find her timing hard to believe.
+- **B15-3.** The Night's crowd ("three million") would take many hours to climb the stairs at twenty abreast; side stairs joining from other districts are implied, not shown.
