@@ -206,7 +206,23 @@ For each book: the questions, who argued which side, how the book left it, and t
 - **Left.** The shard full for a year or two and wanting the piece; the guest brightest and unasked; the Imperium drafting a table of who the hunger eats; the Lord Militant wants a god-weapon; nine phials missing; the body still coming.
 - **Sources (Notes).** Sen on entitlement and the free press; Bengal 1943; the Irish famine; the Law of Spikelets; Leningrad; the Dutch Hunger Winter; Biafra and Uli, and MSF's founding; Larrey's triage; Hardin's lifeboat; Singer's drowning child; Mauss's *The Gift*; Emerson's "Gifts"; Brecht's "first the grub"; Epicurus to Menoeceus; Callicles and the cormorant (*Gorgias*); Aristotle's man who takes no pleasure (reshaped as a Kemmut saying, B12 c19); Schopenhauer's pendulum; Spinoza's *conatus*; the Fire Sermon. 40k: C'tan feeding, the Kryptman cordon, agri-worlds and the food tithe. Banks: "hunger, want, disease"; "money is a sign of poverty" (unverified).
 
+### Book Thirteen: *Enough*
+- **Themes.** Technology that expires: against a learning enemy every new weapon lasts a season, against neighbours for ever, so the arms race fills warehouses with weapons that only work on people (B13 c6, c14, c19). What cannot be written down: tacit knowledge (Ragna's palm, Abbo's slack, the Brôkhyr flex) and what happens to its keeper once it is written (B13 c1, c9, c10, c14). Power that runs on people, not orders: chains of lawful steps, colonels and fees (B13 c2, c3, c15, c19). The end of the ledger: at industrial scale nobody can keep the book of the dead, and each power keeps something else instead: a table, a warranty, a lease, a margin, a grudge, a clock (B13 Notes; c2, c6, c11, c17, c18). Also: whether a remade person is the same person and whose he is (c18); whether a mind that chose not to want can come to want (c12); whether an unasked gift is "a better kind of taking" (c7).
+- **Best lines on each side.**
+  - Expiry: "Each new thing we make against the Bane lasts against the Bane for less than a season. Against our neighbours it lasts for ever." (Gylfi, B13 c6) / "Kin gun. Don't work on da bugs no more. Works on everyfin' else." (the Ork stallholder, B13 c19); "There's nothing in the old to learn… It's only being shot." (Quarrie, B13 c14).
+  - The ceiling: "Let this chamber fix the least that suffices." (Penhallow, B13 c3) / "There's no least that suffices. There's only what the other side has, and a little more." (Vey, B13 c3); "I'm the little more." (B13 c15).
+  - Writing it down: "If I could write it down, I wouldn't be needed." (Ragna, B13 c1) / "You have taken it." "I've written it down." (Abbo and Ragna, B13 c9); "A jacket is not a drawing, princeps. A jacket is a thing that gets hit." (Abbo, B13 c14).
+  - Who decides: "Nobody had decided… Everybody had." and *By whom: The table* (Wrenn, B13 c3) / "You think nobody decides. I decide. Every day… so that by the time it happens, it looks like weather." (Vey, B13 c15). Wrenn ends by writing his own name (c15).
+  - Owing and paying: "It's a lie… We are not giving the Kin a blank because their forge is cold." (*Steady Hand*, B13 c7) / "What you've done is find yourselves guilty and fix your own fine… But don't call it paid." (Úlfa, B13 c7); "A grudge is not hatred, Kâhl. A grudge is an account." (Ystra, B13 c18); "a gift without asking was just a better kind of taking" (Senbi, via the reeve, B13 c7).
+  - The made: "The crucible says he is not issue. And it is right… I sold them our hulls. I won't sell them our children." / "It doesn't say who is Kin." (Ragna, B13 c18); "That's not a gift, Ragna. That's a weight. I can never close it." (Gylfi).
+  - Deciding without the bond: "*I am alone.*… *No. This is what I did.*" and "She did not want to decide it at peace." (Ka'nai, B13 c16).
+  - Firing by proxy: "The firing clock said zero. That was true, by the Kindred's law… And it was a lie, by any other law." (Hrefna, B13 c17); "Write that I knew." (c17).
+- **Left.** The Bane "learning faster" (official Kin belief, c13); Ystra choosing; the lesser perhaps not finished; the shard's question "Have you sold it a neighbour?"; an open Kin grudge against the Culture priced at "that they ask"; Imber's Rest a fortress and Skerry the Imperium's; the deafener in Imperial hands; a forged lease key and twelve inverters in the Eye; the Hollins at 2,109 deaths a week on one route that does not move; Wrenn's own name in the column; Amos Ferrow going home for one dinner.
+- **Sources (Notes).** Polanyi's tacit knowledge; the Fogbank episode (W76 refurbishment); the Tizard mission and the cavity magnetron; HMS *Dreadnought*; the Washington Naval Treaty of 1922; Byzantine Greek fire; *Njáls saga* and wergild; Mauss's *The Gift* (again); the Qianlong Emperor's letter to George III; Machiavelli and selectorate theory (Bueno de Mesquita); vendor kill-switches. 40k: the Leagues of Votann (Kin, Kâhl, Grimnyr, Brôkhyr, Hearthkyn, Einhyr, Hekaton, Ironkin, Oathbands, Fanes, crucibles, the Grand Orion Compact, prospect fleets, ion and volkite, Bastion and Stronghold); the Administratum and Munitorum; Rogue Trader warrants; Titan legions (Warlord, Reaver, Warhound, the Manifold from Abnett's *Titanicus*); Navy Dominator, Lunar, Sword; T'au Custodian, Protector, Manta; Ork freebooters and teef; Commorragh, Incubi, Haemonculi, Wyches; the Dark Mechanicum. Banks: "A Few Notes on the Culture". Fan fiction consulted for technique only (*The Culture Explores Warhammer 40k*, *A Remnant on Remnant*, *Scion Ascendant*, *To Treat with Devils*, *Age of Dakka*, *Da Green Gits and Theh Blue Fings*).
+
 **Sources already spent, in one line:** utilitarian sums and triage, consent theory, the gift (Mauss), famine economics (Sen), non-identity (Parfit), philosophy of mind (Leibniz, Turing, Metzinger), automation (Bainbridge), Red Queen, Chesterton's fence, appetite (Plato, Epicurus, Schopenhauer, Spinoza, Buddhism), control-group intervention (Banks). **Not yet used** (inferred from the Notes): political economy of trade and money, law of the sea and salvage, sovereignty and recognition in law, the history of guilds and patents, epidemiology beyond triage, the ethics of deterrence and arms races, labour and strikes, mutiny, translation and language contact, comedy and carnival as politics, any non-European historical case outside famine.
+
+**Spent by Book Thirteen** (added after B13): salvage law and abandonment, guilds and trade secrets, arms races and treaty limits (Washington, *Dreadnought*), tacit knowledge (Polanyi, Fogbank), technology transfer to allies (Tizard), vendor kill-switches, wergild and the saga, selectorate theory, the Qianlong letter. Mauss has now been used twice (B12, B13): retire it. **Still not used**: labour and strikes, mutiny, translation and language contact, comedy and carnival as politics, epidemiology beyond triage, any non-European historical case outside famine (the Qianlong letter is a quotation, not a case).
 
 ---
 
@@ -291,6 +307,25 @@ Status key: **REST** (worn, rest it for a book), **RATION** (one or two uses), *
 | Drawer (unused weapons; Ko'lan's saying) | B10 (21), B11 (7) | 28 | **REST** |
 | Bad bell-ringing | B12 c9, c14 | 2 | LIVE |
 | "Goes round" (water round a stone) | B11 c17, B12 (22) | | **REST** |
+| *Book Thirteen additions* | | | |
+| A hand laid on a thing to know it (Ragna's palm on the frame, Gylfi's hand on the breech "before every shot", Abbo's "three places, and then a fourth, and then a fifth", two fingers on the burn) | B13 c1, c6, c9, c13, c14, c18 | 6+ scenes | **REST**. It carried the book; a fourth use would be a tic |
+| Ragna's left-wrist crucible burn | B13 c1, c9, c18 | 3 | SPENT (paid off in c18) |
+| "*Nothing on top*" (the gift on a closed account) | B13 c1, c18; echoed c7, c18 by Úlfa and Ystra | 2 verbatim | **RATION** as Kin law; do not explain it again |
+| "Write that I knew" / "Let it be written that I took it knowing that" / "Write the minute" | B13 c13, c17, c18 | 3 | **REST** (a Kâhl formula; joins the "I want that entered" family, already REST) |
+| Grudge as account; the Book of the *Fair Measure* | B13 c1, c18, c19 ("they write them down") | "grudge" 11 hits | **LIVE**: the open grudge against the Culture is a thread |
+| Leases, red lens / amber lens, suspension | B13 c4, c6, c11, c16, c17, c19 | "lease" 34 hits | **LIVE** as plot (the forged key); RATION the image |
+| Withdrawn weapon that "works on everything else" | B13 c6, c11, c13, c14, c19 | 5 | **SPENT** as a line; keep the warehouse as fact |
+| Grey slurry; violet beam "straight as rules" | B13 c6, c13, c16, c17 | | **RATION** |
+| The tide going out / coming in (the bond under the deafener) | B13 c16 | 1 chapter | SPENT for the deafener |
+| "The least that suffices" / "a little more" | B13 c3, c11, c15 | 4 | **SPENT** |
+| The *why* column | B13 c2, c20 | 2 | LIVE only as Fask's habit; do not grow another column (B12's columns plus this one are enough) |
+| Clocks (three brass clocks; firing, rescue, billable) | B13 c17 | 1 | SPENT |
+| Bay forty (the room left off the tour) | B13 c10, c18 | 2 | SPENT |
+| "Every step of it lawful" chains of custody | B13 c2 (Forge Priority), c16 (the tender), c19 (Tennick's twelve) | 3 | **REST** |
+| Bad bell-ringing (Adam Fenn) | B12 c9, c14; B13 c16 | 3 | **REST** (was LIVE) |
+| "Not recovered. Made." | B11 c20; B13 c9 | 2 | SPENT |
+| Lumen strips, lumen globes as scene-setting light | B13: 9 hits (c1, c2, c3, c5, c16 and others) | | RATION; it is becoming the default Imperial light |
+| Choral numbers again: "nine" (116 hits in B13), "eleven" (60) | B13 throughout (nine phials, nine freighters, nine days, nine spikes; eleven days, eleven years, eleven worlds, eleven million) | | **REST both hard**; B13 leaned on them more than any book |
 
 ---
 
@@ -324,6 +359,25 @@ Counts are per-book hits, B1…B12. Most rose sharply from Book Nine.
 | Closers on a margin entry or a spoken name | B9: 12 of 24 chapters; B7 c14, c17; B8 c19 | | **REST.** |
 | Closers on "and did not mind" | B6 c19; B12 c4, c16 | | REST. |
 | Name-echo recycling | Pell ×3 (Hanne's son, Brannick, Anscombe); Brannoch Teal ×2; Hanna/Halla Vey; Ada ×2; Dace; Quell ×2 (Jory, Hallam); many "Bran-" names | | Check every new name against `personas.md`. |
+
+**Book Thirteen** (counts are raw `grep` over `book13/ch01–ch20.md`; they measure habit, not meaning):
+
+| Tic | B13 count | Note |
+|---|---|---|
+| "was silent" | 7 | Has **replaced** "was quiet" (1 hit in B13). Same beat, new word: rest both. |
+| "said nothing" | 8 | Plus "Nobody said anything", "Nobody spoke". |
+| "for a long time" / "for a while" | 6 / 6 | Down from B11–B12, still the silence marker ("sat… for a long time", c9, c12, c16, c17). |
+| " very " | 2 | **Fixed.** Keep it there. |
+| "That was what X was" / "That was the…" | "That was what" 7; "That was the" 22 | The chapter-level gloss: "That was how the Legio kept its engines" (c9), "That was Abbo's power" (c9), "That was the lesser." (c12), "That was the whole of the trouble" (c12), "That was the thing" (c8, c16), "So that was what the yards were for." (c10). **REST**: it explains the image the scene has just shown. |
+| Looking at one's hands | "his hands" 19; "looked at his hands" 3 (Eskil c12, Gylfi c18 twice) | Eskil's hands shake in his sleeves (c12, c13); Abbo's blistered hands; Strell's half-raised hand (c9). Too much hand business with the "hand laid on a thing" motif on top. |
+| Closing one-line paragraphs | c3 "Then she pressed it down."; c5 "We'll be here a year."; c13 the cable sentence; c16 the deleted *I do not blame*; c17 "She says she has decided."; c18 certification | Most chapters end on a short line after a longer one. The good ones end on an act (c3, c16, c20); the weaker gloss (c10, c14). |
+| "found that she…" / "she had not expected to mind, and she did" | "found that" 4; "minded" beats in c9, c16, c17 | The "did not mind" closer of B12 has turned into "minded" (Ragna c9, Ka'nai c16 "She minded.", Hrefna c17 "she did not want him to"). Same move, inverted: rest. |
+| Lumen images | 9 | "lumen strips that had burned the same colour for nine hundred years" (c3), Fask's lumen strip (c2), Gylfi's bench (c1), the cellars (c16). |
+| "exactly" | 14 | Now Wrenn's copying word ("copied exactly", c15) and the Culture's ("exactly right, down to the scorch", c18). |
+| Writing-down verbs | "write it down" 6, "written down" 4, "wrote it down" 4, "Write that" 4, "entered" 17, "printed" 22 | **Book Thirteen's signature tic.** "Assay wrote it (down)" closes three Hearthspake beats (c13 ×2, c18) and the c10 contract. Rest it. |
+| "I know." as the whole reply | 8 | Ragna c10 ×2 and c18 ×3, Ka'nai c16, Hrefna c17, c14. Replaces B12's "Yes." |
+| The opponent-is-right beat | still present: "That's true… Put it in." (*Steady Hand*, c7); "That's a good reason." (Assay, c5); "I deserve that." (*Late Bloomer*, c10) | Lighter than B10–B12 but not gone. |
+| Assay's tells | "low (even) voice" ×3; the light "in its slot" moving ×4 | Its only physical tell. Vary it. |
 
 **Other habits.** Polished's speech is the most distinct Mind voice; most Minds sound alike (wry, short, minuted). The T'au formal register and the Necron "We"/meaning-versus-aloud split are the best-differentiated voices (B6–8 digest). Orks have had no point of view since B7.
 
@@ -364,6 +418,17 @@ Counts are per-book hits, B1…B12. Most rose sharply from Book Nine.
 - Comic or farcical chapters since the Ork strand went quiet (B7).
 - Present-tense action set-pieces, battles told at length from the void (only B8 c12, B9 c13 come close).
 - A point of view from Chaos, the Drukhari, the Leagues of Votann, or a rank-and-file Tyranid-facing soldier over a whole campaign.
+
+### Forms Book Thirteen used (now spent or rationed)
+- **Saga opening** in a reported, genealogical voice ("There was a woman called Ragna, Hûld's daughter…"; laws explained as "This is how they say it came to be said"), B13 c1. **SPENT** for the Kin.
+- **Field manual with revision history** (preamble, warranty terms, lease clauses in blockquote, revisions A–D each with issue date, guarantee, change, evaluator's notes; a captioned **Plate 1 redrawn each revision**; a withdrawal notice; a paragraph the guild asked to be removed), B13 c6. **SPENT.**
+- **Treaty schedule with marginal notes in four hands** (Wrenn, Vash'ya, Assay, and the chancery's red "fourth hand"), articles numbered, signature block, a last shaking-hand note, B13 c11. Ticks off "a treaty draft with marginal objections" from the list above. **SPENT.**
+- **Bridge log folded into close third** (timestamped italic entries from Assay's hand alternating with Hrefna's POV; a factor's notes; three clocks read at the end), B13 c17. Ticks off "a ship's log over a battle". **SPENT.**
+- **Hour-by-hour headings** (*Hour one*… *Hour six*) for a chemically altered state, B13 c16. **SPENT.**
+- **Grot vox transcript** in blockquote (SNIKKIT / WURT), B13 c8: the Orks' return to the page, kept short. RATION.
+- **A first-person deposition never shown** (Ragna's statement "written the same night and never altered", c13) and **Ka'nai's slate record**, edited on the page (the deleted clause), c16. The deletion is the device: SPENT.
+- **Battles told at length from inside a machine** (the Titan through the Manifold, c14) and **from the ditch** (c8): the "rank-and-file soldier" and "present-tense set-piece" gaps are partly filled (still past tense).
+- **New POV peoples**: the Leagues of Votann (c1, c9, c10, c13, c17, c18), the Drukhari (c19), a Titan princeps (c14), a Guard trooper (c8). Still untried: Chaos POV, a Tyranid-facing campaign over a whole book, an unreliable narrator, letters both ways, a trial transcript, a trade ledger as a chapter.
 
 ---
 

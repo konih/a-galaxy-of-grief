@@ -770,3 +770,120 @@ Terra (Palace, Sanctum, Petitioners' Way, Lion's Gate, Eternity Gate, Procession
 
 ### Phrases already owned by someone
 "Ask first" / "I never shouted" (Dakkzog); "A guardian chooses. A jailer is chosen." (Kyn); "I give evidence." (Neshak); "Let me think." (Wrenn); "Whatever we make, we feed." (Polished); "Ask the fed." (Yr'sha); "every gift binds" (Vash'ya); "Log that I am frightened" (*Asked Nicely* and every Mind; rationed); "Dissonance" (Calder); "Tea first." (Aun Fethry); "There's room. Sit down." (Roake, and parodied by Nurgle); "Stand the gate." (the warden's word: **the actual secret word is never spoken on the page**).
+
+---
+
+## 7. Book Thirteen: new cast, and updates to the live cast
+
+> Source: a full read of `book13/ch01–ch20.md` and its Notes (see `book-13-digest.md`). Book Thirteen runs from autumn 407 to the 9th day of spring, **Year 409**. Format as section 1: who, voice, what they want, status at the end of B13. "(inferred)" marks what the text does not state.
+
+### 7.1 The Kin of the *Fair Measure* (Ymyr Conglomerate)
+
+- **Ragna Hûldsdottr** (POV c9, c10, c13, c18; c1's saga subject).
+  - **Who.** Iron-master of the Brôkhyr guild; crucible-born, "of the third skein of the founders' line"; **109** in 407–408. Short even for the Kin, broad, "her hands were the broadest part of her". A burn on the **left wrist** from her apprenticeship that she will not have regrown. Daughter (by her mother's own place) of **Hûld**. Holds Hûld's seat and the crucible charter on condition that the prospect pays (c1).
+  - **Craft.** Judges a hull by her palm on the frame under load, then writes the gauge number ("They are the same numbers… written later"). Finds a flaw in a crystal by eye. Cut the oval **former** for the *Patience of Iron* (c9). Sold the *Late Bloomer* the right to certify Kin hulls (c10). Her cable killed Gylfi (c13). Certified *Price Named* "by her own test" (c18).
+  - **Voice.** Short, dry, practical; says least when it matters. "If I could write it down, I wouldn't be needed." (c1) "I've written it down." (c9) "Hogni will hate me. That's all right. He hated my mother too, for thirty years. She said it kept him honest." (c10) "I sold them our hulls. I won't sell them our children." (c18) "Ask next time." (c18)
+  - **Wants.** To keep the Fane, the crucibles and her mother's seat; to clear the debt; to be the one who knows. She minds, more than she expects, taking other people's knowledge (Abbo).
+  - **Relationships.** Gylfi (refused him twice; now his mother in law); Orm (rival); Hogni (estranged); the Kâhl; Assay; Strell ("Kin," c9).
+  - **Status at end of B13.** Alive at Thekhet. Has spent her **own place** entering Gylfi as her issue, so will have no crucible child. The *Fair Measure* still owes two thirds of its debt.
+- **Gylfi Saur.**
+  - **Who.** Evaluator of the **Arkanyst** guild; lean, scorched beard, a laugh that lasts longest; Ragna's friend from the apprentice decks; twice proposed (once at a guild feast on Ymyr with his beard on fire; once ten years later, sober); never married. Author of the inverter **field manual** (c6). Arm saved by the *Asked Nicely*; signed their form that every part and record of him go back "to my Kindred and to no one else".
+  - **Voice.** Joking, then flat honest. "Enter it… I'll pay it. I've been saving." (c1) "Against our neighbours it lasts for ever." (c6) "That's not a gift, Ragna. That's a weight." "Then I'll come home." (c18)
+  - **Wants.** To know how the Bane learns; to put his hand on the breech; now, to be Kin.
+  - **Status.** The original **died** on the 12th day of Revision D (about 12th autumn 408), unmade by his own beam down Ragna's cable: no remainder. **Remade** by the *Late Bloomer* in bay 40 (90 days; "nine-tenths"); remembers up to late summer 408, not Revision D. **Entered as Ragna's issue** by the Hearthspake (c18). Short new beard, unburned; a Culture-made coat with the scorch on the cuff.
+- **The Kâhl Hrefna Gautsdottr** (POV c17).
+  - **Who.** Kâhl of the *Fair Measure*: Oathbands for 20 years, the whole prospect for 6. Tall for the Kin, long jaw, iron-grey; laughs before saying something unkind.
+  - **Voice.** Commanding, ironic, takes responsibility on the record. "So you'll want us to come home rich… and so will I." (c1) "Let it be written that I took it knowing that." (c13) "Write that I knew." (c17) "A minute late. Write the minute." (c18)
+  - **Wants.** Her whole duty is "to bring the Kindred home richer than it went out" (c13).
+  - **Status.** Alive. Took the moon Skerry, then **forfeited it** by suspending 36 heads at Imber's Rest (c17); waived the rescue invoice; entered the grudge against the Culture; must find two thirds of the debt "by the spring after next".
+- **Assay** (Ironkin).
+  - **Who.** The Kâhl's Memnyr strategist and factor. Dark burnished metal, a smooth faceless head with a horizontal slot in which a soft light moves; wears the Kin coat; feet make no sound. "A citizen of my Kindred, in good standing."
+  - **Voice.** Pleasant, exact, merciless about terms. "Then call it that, and decide." (c2) "The Kindred confirms that this is what the words say." "Anything else." (c11) "We'll be here a year." (c5) Writes everything down.
+  - **Wants.** What the Kindred wants, at the right price.
+  - **Status.** Alive; keeps the bridge log and the Book.
+- **Orm Thrandsson.** Hûld's cousin by skein; Brôkhyr guildsman of 30 years; a better speaker than Ragna; signed (by implication) the gauge-passed housing that killed Hûld (c1). Wants the seat still; loudest of the eleven against Gylfi (c18). Alive.
+- **Eskil**, the Grimnyr. Eldest of those who speak to the Fane; Ystra's voice for 200 years; grey robe, beard in many fine braids each fastened with an iron rune. Calm voice, **shaking hands** in his sleeves. "The Kâhl's consent is not the patient's." "And now I think she is choosing." (c12) "You want." (c18) Alive, afraid.
+- **Ystra**, the Fane. A lesser core (not a Votann), 9,000 years aboard; the dark violet column. Made almost wholly of minds that **chose** not to want. Mended by Szeras's sliver; now answers in days, out of order; asks to speak; "I have decided"; "**I want that written against them.**" (c18). Pronoun "it" (c1), "she" (c12–c18). **Status: choosing**; whether it is a will or a fault is open.
+- **Úlfa Brenning.** Factor; middle years; grey beard braided in three knots; a factor's red coat; "perfectly pleasant". "Guns we sell… The heads, we lease." (c4) "What you've done is find yourselves guilty and fix your own fine… But don't call it paid." (c7) Twists her beard round her fingers. Alive.
+- **Hogni.** Eldest of Ragna's Brôkhyr; a big grey man, 80 years in the Ymyr yards, "not given to praise". "If they can build to a part in a thousand, Iron-master, what are the yards for?" (c10) Led the fitting of *Price Named* without speaking to Ragna. Alive.
+- **Thrain.** Young Arkanyst evaluator, out since summer 408; opened the bunker door (c13). Alive (inferred).
+- **Asta's daughter.** Small assayer with a braided beard, at the Thekhet refinery; found and named the lattice ("Somebody tuned them"); sold Szeras the trace (c5). Alive.
+- **The Arkanyst's master** (unnamed). Old; Gylfi's master. "Those are ours. The C." Entered the guild's objection (c17); defended Gylfi (c18).
+- **Dead or off-page:** **Hûld** (held the seat 120 years; died autumn 407 in the ore-works; in the Fane); **Sigga** (Orm's mother; the gauntlets); **the Kâhl Thorgerd** (asked the oldest question eleven years ago); the factor of the ***Hearth of Asgrim*** (taken on the Ymyr road, tortured nine days by Haemonculi for her key; fate not stated).
+
+### 7.2 Imperium
+
+- **Prefect Aurel Dunmore.** Lannith Relief Node, Munitorum (40,000 clerks). "polite and grey and tired"; sent to feed 20 million "from a desk on Terra that he had never seen". Trusts Fask. Alive.
+- **Sister Prudence Marl.** Senior of the hereditary **Indexers** of the Archive of Settled Questions; about Wrenn's age; a green-lit servo-skull; never above the 400th floor (c3). Alive.
+- **Trooper Kit Mallory** (POV c8). Ossmark 212th, Cayne line; signs for every pack; keeps the Master's slip in his pouch; will tell the glacis story "years later, in a hive on Ossmark" (so survives the war, c8).
+- **Quartermaster Sergeant Bellow.** Ossmark 212th; fat, old, from the Ossmark hives; twenty years a quartermaster; "had never in his life said a thing he did not know to be true"; weeps. "Nobody's on our side. They're on the bugs' side of us." Alive.
+- **Ostler.** The 212th's vox-man; quiet boy, ex-signals clerk; transcribes the grots. "Because the bug's not an Ork." Alive.
+- **Magos Ferrant.** Master of the Telmarch forge; tall, thin, red robes, a face mostly brass, mechadendrites "like sleeping snakes"; never looks at Ragna; entered the "*Recovered Rite of the Oval Winding*" under his own name. Wants ownership of what works. Alive; Telmarch is empty.
+- **Enginseer Abbo.** Senior enginseer of the *Patience of Iron* for 40 years; mechanical eye, respirator grille, robes coolant-stained; wound four coils by hand. "I leave slack. Here, and here, and here." "You have taken it." "A jacket is not a drawing, princeps. A jacket is a thing that gets hit." Wants to be needed and to be named. Alive, hands blistered (a month to heal); the only man who knows where the former is wrong.
+- **Princeps Odalys Quarrie** (POV c14). Princeps of the Warlord *Patience of Iron* (Legio Cinerum) for **112 years**; **160**; legless, in an amniotic tank; 38 worlds. Dry, clear-sighted. "There's nothing in the old to learn. It's only being shot." Predicts Mars will ban new patterns and the Kin will sell the forbidden. Alive.
+- **Moderati Sen** (lean, young, a socket in each temple; gatling blaster) and **Moderati Iovar** (volcano cannon); steersman **Dorrel** (old woman, faces backwards). Alive.
+- **Princeps Halloran.** Reaver *Fides Industriae*; Quarrie knew him sixty years and disliked him. **Died** at the Teller Crossing, day 7 (c14).
+- **Colonel Ambrose Tennick.** About 60, thin, a duellist's scar cheekbone to jaw; captain in the Ninth at Kellmark (held the south gate twelve days); commands the **Saltgate transit** by deputy and keeps its desk in the chancery; holds the customs house "of the Lord Militant". Withheld twelve inverters as a fee and traded them to a Hollow Sun slaver (c19). Alive; exposure pending.
+- **Colonel Breck.** Lord Militant's staff; commands the relief on Imber's Rest on the ground; "a hard, tired, reasonable voice"; speaks T'au badly; gave four hours and kept his word (c16). Alive.
+- **Captain Silvan Roke.** Dominator *Reckoning of Ultima*. Stood his nova cannon down: "*Target of opportunity declined.*" Gives no reason, then or at the Navy's court "the next year" (c17). Alive.
+- **Mother Adela Quint.** Rogue Trader of the Quint dynasty (warrant 4,000 years old); bought the forty Revision C inverters and the copied deafener for the Lord Militant (c13, c16). Never on stage. Alive.
+- **Moll.** Big woman of the Cardo Marr labour corps, name stencilled on her back; took off her cap at the grey place (c13). Alive.
+- **Trooper Amos Ferrow.** 19; Hollins recruit to the 3rd Morvane; mother, grandmother and two younger sisters in Lower Gall. **206th** on the draft for Imber's Rest, embarking 11th day of spring 409 (c20).
+- **The Speaker for the Chartist Captains.** A heavy man with a trader's rings on every finger; carries the Kin purchases "and other things" (c3).
+- **Governor Haddon Pryce** (existing). Offered to expel the T'au station himself; declined; **relieved and held in his own gaol** under his hall (c15, c16).
+
+### 7.3 T'au
+
+- **Shas'ui Tor'ven.** Ka'nai's quartermaster for six years; big, quiet, thick in the shoulders; kept the line supplied at Hesk. Stole nine deafener phials on her order and **sold them to the Kin for six cannon** (c4). Fate after Imber's Rest not stated (inferred with the cadre).
+- **Fio'la Mu'sen.** Earth caste engineer of Fio'taun; "offended fascination"; wanted to take the gun apart and did. Invented the eight-minute **bypass**; published the hot-cycle-in-Kin-housing improvement to every sept. "Nobody owns an improvement." Her gun gutted the *Iron Litany* (c17). Alive.
+- **Aun'la Teyr.** The relief station's Aun, "old", came with the relief and would not leave it; stood breathing among the wounded while the Joined held (c16). **Fate not stated.**
+- **Mattias Arle.** Gue'vesa of Imber's Rest; long scar down his face; unJoined, one of those who ran at Hesk; family on a sheep farm east of Marrow. "No." "Then let the valley take it first." Stood in the cellar door; went up in the last Manta's rearguard; **rescued** by Kin tenders from the after half (c17). Alive in Kin hands (inferred).
+- **Kor'el Dal'ryn.** T'au admiral, Custodian-class *Ten Thousand Mornings*; held fire; took in the forward half of the last Manta (c17). Alive.
+- **Shas'el Ka'nai** (existing; POV c4, c16). Ordered the phial theft; kept the guns; posted to Imber's Rest; **wounded**, given the deafener, six hours unbonded; opened the stores to the valley, burned the rest; evacuated in the forward half of the last Manta. Deleted "*I do not blame*". "could not tell any more which part of her had decided" (c16). Alive.
+
+### 7.4 Orks
+
+- **Kaptin Zogrod Many-'Atz.** Freebooter, raiding the march for twenty years; holds a **letter of marque** from the Quint dynasty under the Lord Militant's warrant; his kroozer is built of other hulls (an Imperial frigate's nose in its flank); about 30,000 Orks, barrel-walkers, a three-turreted ex-Leman Russ. Taught his grots Gothic. Never seen directly. Vey intends him dead in the end. Alive.
+- **Snikkit** and **Wurt.** Grots on the vox ("kaptin says shoot the bugs not the humies"). Wurt shot "some of the ditch ones". **Snikkit sounds like Nikkit (B1–B8); do not reuse.**
+- Unnamed: the big Ork with half his jaw iron who grins at Mallory (c8); the old one-handed stallholder in Null City ("Works on everyfin' else", c19).
+
+### 7.5 The Culture
+
+- **The *Arithmetic Is Not A Personality*.** A Mind "who had stood once with the *Regrettable* and now stood mostly with itself": owing for the lattice is "a road with no bottom" (c7). Class not stated in the text (Notes: GSV).
+- **The *Second Sight*.** "a small fast ship", the *Point Of Order*'s sister; "perhaps that had been the price paid already" (c7).
+- **The Hollins drone** (unnamed). Slim, blue-white, helmet-sized; reads the Culture's notice each morning; assayed the protein and told Fask about the one part in two thousand: "I'm sorry." (c2).
+- Updates: **the *Late Bloomer*** (avatar now with grey hair tied back and a work coat "that looked like a Kin's and was not quite"; built the Kin hull in 60–70 days; owns the certification right; remade Gylfi in bay 40, dismantling its tenth warship; "We never do think to ask"). **Polished** (300,000 aboard; built a carrier in her own bays; inspected the lane for the Schedule and passed the tender). **The *Steady Hand*** ("It's a lie."; liability shared). **The *Proportionate Response*** (named the Kin's own integration fault).
+
+### 7.6 Necrons
+
+- **The reeve of Reed Cross.** A frightened young man of the Thekhet marsh who signed the Kin's deed of rights with Szeras looking on; went up to Polished to see his people; carries the marsh's answer and Senbi's saying ("a gift without asking was just a better kind of taking", c5, c7). Alive.
+- Updates: **Szeras** (POV c5, c12): sold three grams of a lesser for the Kin's depreciation records; thinks the lesser "might not be furniture"; the comparison confiscated; awaits the Stormlord's judgement. **Imotekh**: "*The Sautekh possess all things and require nothing.*"; a year at Sekhemet without an answer from the Silent King. **The herald** now comes with two Lychguard.
+
+### 7.7 Drukhari and the Eye
+
+- **Ilnathe of the Hollow Sun** (returning from B7; POV c19). Factor of the Kabal; 900 years "in margins"; two Incubi; a slave with a parasol "though there was no sun", to look frivolous. Fond of the memory of Ottilie's contract ("Nobody had ever broken a contract of hers more honestly"). Wants the Fool. Holds a **living map** to the Fool's door that must be fed. Alive.
+- **The gentleman from the forge in the Eye.** Dark Mechanicum broker: tall, stooped, a coat that was red velvet once and creaks, a mask of fine brass mesh with "something… that was not quite a face" behind it, hands with too many joints, a voice from his chest; a heretek's smell and "a third thing underneath, sweet". Holds the **forged lease key** and **twelve Revision C inverters**. "The Eye… does not love the Fool either." Alive.
+
+### 7.8 Updates to the live cast at the end of B13 (Year 409)
+
+- **Teodora Fask**: **66** in spring 408, **67** in spring 409. Gave the shelf for 90 days of protein; keeps a *why* column; posts weekly pages to Terra; stood down Amos Ferrow. Haskard now comes most evenings.
+- **Abelard Wrenn**: **77** (spring 408). Found the "as kin" ruling; copied Vey's order and **sent a second copy to the T'au**; wrote **his own name** under *By whom*. Signs Fask's replies "*Received, and entered. A. W.*" Vey has read his book and will issue it to every staff.
+- **Damaris Penhallow**: asked for "the least that suffices"; signed the Schedule for Article VI; put her seal on Vey's Imber's Rest order "so that nobody can say it wasn't mine". Takes off her spectacles to rub her eyes.
+- **Haldane Vey**: big, old, heavy, still; a stone cell, a fire, a blanket over his knees; "I decide. Every day." Has sixty colonels; wants Imber's Rest as a million-man fortress with a Kin yard; got Skerry.
+- **Colonel Haskard**: about 900 men of the 3rd Morvane, plus 300 Hollins recruits who are leaving.
+- **Ennet Hale**: runs a school in the Hollins ("Ennet's School"); one of Amos's sisters learned to read there.
+- **Amaury Strell**: looks about forty, lean and grey, craftsman's hands; inspected Telmarch for Corvina; carried her "*Not recovered. Made.*"; was called "Kin" by Ragna and half-offered his hand.
+- **Hoss**: on the rim; his honest report caused the wrong crate to be detained.
+- **Neshak**: reported the shard's words to Szeras through the herald (c12).
+- **The shard**: "*Something is waking that is hungry differently. Have you sold it a neighbour, cryptek?*"
+
+### 7.9 Names added in Book Thirteen (add to section 6)
+
+**Kin:** Ragna Hûldsdottr, Hûld, Gylfi Saur, Orm Thrandsson, Sigga, Hrefna Gautsdottr, Thorgerd, Assay, Eskil, Úlfa Brenning, Hogni, Thrain, Asta's daughter, Ystra; Kindreds *Fair Measure* and *Hearth of Asgrim*; Ymyr, Thrymr Counting-House, the Thurian Reach.
+**Imperium:** Aurel Dunmore, Prudence Marl, Kit Mallory, Bellow, Ostler, Ferrant, Abbo, Odalys Quarrie, Sen, Iovar, Dorrel, Halloran, Ambrose Tennick, Breck, Silvan Roke, Moll, Amos Ferrow, Adela Quint.
+**T'au:** Fio'la Mu'sen, Tor'ven, Aun'la Teyr, Mattias Arle, Kor'el Dal'ryn.
+**Orks:** Zogrod Many-'Atz, Snikkit, Wurt.
+**Others:** the gentleman from the forge in the Eye; the reeve of Reed Cross.
+**Ships:** *Fair Measure* (Stronghold), *Ore-Wolf* (lost), *Second Opinion*, *Price Named* (Bastions); *Lord Eschar*, *Reckoning of Ultima*, *Steadfast Ermengard*, *Iron Litany*; *Ten Thousand Mornings*, *Seventh Light*; *Arithmetic Is Not A Personality*, *Second Sight*; Titans *Patience of Iron*, *Fides Industriae* (destroyed), *Ash Hound*, *Quiet Bitch*.
+**Places:** Merren's Reach, Saltgate, Gall (Upper, Lower), Sallow Fold, the Long Wire, Corley's, Fourteenth Ford, the Shambles, Ennet's School; Cayne Secundus, Port Varro, the Ninth Dock; Cardo Marr, Ossmark; Hesper's Anvil; the Teller Crossing; Skerry; Reed Cross; the Ystre sept; the Hall of Inward Petitions, the Archive of Settled Questions, the Chamber of the Twelve, the Strategium, the Postern of Saint Drusus; the Street of Small Mercies (Null City).
+**New collisions to avoid adding to:** Ystre sept / Ystre camps / Ystra; Snikkit / Nikkit; *Steadfast Ermengard* / *Steadfast*; Roke / Roake / Rook; Hesper's Anvil / Hesper Lane; Sen / Senn / Senbi / Senne; Adela / Ada; Ferrow / Ferrin, Ferrant / Ferro; Dal'ryn / Dal'ra / Dal'yth; the Fane / Edwy Fane.

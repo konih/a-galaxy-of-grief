@@ -1,4 +1,4 @@
-# Series ledger: every power, technology and place, Books 1–12
+# Series ledger: every power, technology and place, Books 1–13
 
 The state of play at the end of Book Twelve (spring, Year 408), drawn from the digests (`original-chapters-1-43.md`, `book-1-digest.md` to `book-12-digest.md`, `state-of-play.md`) and checked by grep against `books/`. References: "orig" means alanmeiner's chapters 1–43; B1 runs from c44 to c75; each later book starts again at c1. **(inferred)** marks anything the text does not say outright. Books 1–8 count time in **Days** from the Culture's arrival. Book 9 changes to **Years** from the guest's departure (Day 2129 = Year 0). Day ≈ 2129 + 365 × Year.
 
@@ -562,6 +562,30 @@ The B1–B11 list was compiled by a research pass over the digests and spot-chec
 | 50 | **B12 c17** | Culture → itself | Refuses to build more ships ("we'd be what governs you") | Printed with the names |
 | 51 | **B12 c18** | Hoss → T'au council | The bond test (the grey sliver) | Bond public |
 | 52 | **B12 c18** | Persons unknown, from Fio'taun | **Theft of nine deafener phials** | At large |
+| 53 | **B13 c2** | Kin (*Fair Measure*) → Hollins (Fask, Node) | 5,000 t of Bane-protein a day for 90 days (1 part in 2,000 human) **for the shelf**: 1,200 original command books, as salvage deeds | Delivered; shelf taken in summer; **11 worlds claimed** in Kin courts (c20) |
+| 54 | **B13 c5** | Kin ↔ Thekhet marsh towns (Sautekh permitting) | Drift rights: clear 40 km, pipe run-off, a water plant, **a fifth of the yield in food** | Deed witnessed by the herald and the reeve of Reed Cross; Imotekh refuses any direct trade |
+| 55 | **B13 c4** | Tor'ven (on Ka'nai's order to steal and destroy) → Kin factor | **The nine deafener phials** (#52 solved), for six cyclic ion cannon | Kin copy the drink; it returns to T'au wounded at Marrow (#64) |
+| 56 | **B13 c4** | Kin → T'au (Ka'nai's cadre) | Ion cannon sold; **targeting heads leased** under Clause 4 | Suspended once (Mu'sen); bypass built; fined and restored |
+| 57 | **B13 c4, c11** | Mu'sen → every sept (and the Kin) | Hot-cycle improvement in Kin housing, **published free** | Kin object "under another schedule"; the gun guts the *Iron Litany* (c17) |
+| 58 | **B13 c9** | Kin (via the Quint warrant, a fifth to the Quints) → Legio Cinerum | A containment coil, then **the former** (a coil in 9 days, not a year) | Engine walks; Ferrant claims a "Recovered Rite"; Corvina: "*Not recovered. Made.*" |
+| 59 | **B13 c6** | Kin → Lord Militant | Transmatter inverters, Revisions A–F, **warranted by effect** | Each dies against the Bane in under a season; all dead at Telmarch by day 4 |
+| 60 | **B13 c6, c7** | Kin → the Culture (and seven Minds) | The field-eating lattice trace, sold openly at Cayne (11 g superconductor) | Leads to the liability vote |
+| 61 | **B13 c7, c18** | Culture (Conference 34–22) → Kin | An unarmed Bastion hull built and Kin-fitted with isolated controls: **the *Ore-Wolf* account** | Paid and closed, "nothing on top"; named *Price Named* |
+| 62 | **B13 c7** | Polished ↔ the marsh people | Gardens given up to build a grain carrier, **after asking them** | Yes, mostly; the noes asked for it in writing |
+| 63 | **B13 c10** | Ragna (*Fair Measure*) → *Late Bloomer* | **The right to certify Kin hulls** in the *Fair Measure*'s name, for a third of the debt in feedstock plus a tenth of every hull for 100 years | Subject to the Hearthspake; in force (inferred) |
+| 64 | **B13 c12** | Szeras → Kin (Arkanyst, Fane) | A **3 g sliver of a living lesser** for 112,000 depreciation comparisons | Sliver mends Ystra (she chooses); the herald confiscates the comparison |
+| 65 | **B13 c3, c8** | Lord Militant (via Quint marque) → Zogrod's Orks | A letter of marque: "point them" | 30,000 Orks fight beside the Ossmark 212th; Vey wants them dead in the end |
+| 66 | **B13 c11** | Imperium, T'au, Kin (Culture inspecting) | **The Imber's Rest Schedule**: ceiling, lease covenant, the lane, hull ratio, the Hollins route | Every Article gone round within the winter except **VI**, which held |
+| 67 | **B13 c11, c13** | Governor Pryce / Lord Militant → Kin | **Skerry** mining concession, then the moon outright for an Oathband | **Forfeit to the Imperium** under III.4 when the Kâhl suspended the heads (c17, c18) |
+| 68 | **B13 c13** | Kin (via Mother Adela Quint) → Lord Militant | **40 withdrawn Revision C** inverters, outside the ceiling (II.3); 52 loaded | Fired on T'au Mantas; suspended by the Kâhl at 00:09:54 (c17) |
+| 69 | **B13 c16** | Navy and Quint (Kin-copied deafener) → T'au wounded at Marrow | **Swapped "analgesic"** in a seized relief tender that Polished passed | Ka'nai and about 200 Fire caste dosed; six hours unbonded |
+| 70 | **B13 c15** | Wrenn → T'au Water caste (Vior'los) | An exact copy of Vey's order, by Culture post | Ka'nai warned 30 days ahead |
+| 71 | **B13 c16** | Ka'nai → the valley of Marrow | 1 h 40 min to carry from 36,000 t of grain (300 t taken); the rest burned | Recorded; "*I do not blame*" deleted |
+| 72 | **B13 c17** | Kin tenders → T'au and Navy survivors | 613 rescued (Arle among them) | **"No invoice."** Billable 00:11:24, unpaid by Vey |
+| 73 | **B13 c18** | *Late Bloomer* → Kin (unasked) | **Gylfi Saur regrown** in bay 40 from the *Asked Nicely*'s kept records | Ystra's **grudge**: "For the making… without asking, open. Price: that they ask." Ragna enters him as her issue |
+| 74 | **B13 c19** | Tennick (customs fee in kind) → Hollow Sun slaver | **12 withdrawn Revision C inverters**, "every step lawful" | Suspended by the Kin; then sold on |
+| 75 | **B13 c19** | Haemonculi (from a captured *Hearth of Asgrim* factor) → Hollow Sun → the forge in the Eye | **A forged lease key** (lifts any Kin suspension) with the 12 inverters, for **a living map to the Fool's door** | Key and guns in the Eye; the Hollow Sun must feed the map |
+| 76 | **B13 c20** | Kin → Hollins (Article VI funds) | Water piped from high springs to 11 camps, for a fee | Weekly deaths down to 2,109 |
 
 **Patterns.** The Imperium refuses and then takes quietly. The Culture gives and then cannot stop. The T'au give and bind. The Necrons lend and lose control. **Nobody has yet traded technology with the Drukhari, the Votann, Chaos or the Orks** (the Orks' belief-tech is untradeable by its nature).
 
@@ -653,3 +677,93 @@ Distances are rarely given. Directions are as stated, otherwise (inferred).
   - Do not let a kind sentence make a vast thing pause (state-of-play traps).
   - Nobody is only a number.
   - Asking is a real force, and asking does not make a thing right.
+
+---
+
+## 16. Book Thirteen additions (Years 407–409)
+
+> Source: `book-13-digest.md` (all of B13 read). Exchanges are #53–#76 in section 13. This section **supersedes** these lines above: section 11 ("Leagues of Votann: zero hits"; "Drukhari… Commorragh is never visited"; "Titans mentioned once"; "Ork empires… only Dakkzog's"); section 13's "Never shown: any T'au void battle"; and section 15's Votann "clean slate". Every one of them was put on the page in B13.
+
+### 16a. New power: the Leagues of Votann (the Kin)
+- **Who is on the page.** One Kindred, the ***Fair Measure***, of the **Ymyr Conglomerate**. Its debt is held by the **Thrymr Counting-House** at Ymyr. A second Kindred, the ***Hearth of Asgrim***, is named (a factor of theirs was taken on the Ymyr road, c19). No Votann (ancestor core) is seen; the *Fair Measure*'s **Fane, Ystra**, is "a lesser core".
+- **Government.** The **Kâhl** (Hrefna Gautsdottr) and the **Hearthspake** of guildmasters. Guilds: **Brôkhyr** (Iron-masters, certification), **Arkanyst** (Evaluators), **Grimnyr** (the Fane's voices). Ironkin (**Assay**). Laws are crucible, gift, grudge, salvage and certification (digest §4.3–4.7).
+- **Arrival.** Came east through the shadow in autumn 407 on a prospect (they navigate by logic-core, not the Warp) to pay a debt, and found the Bane's drifts worth rendering. By spring 409 they have operations at Thekhet, Lannith, Cayne and Telmarch, on 11 claimed Lannith worlds, and among the T'au.
+- **Their view of the Bane.** An "older war"; "cutting up the Bane's ships for six thousand years… Farther in" (c1, c5; see digest §8.16). Official belief since autumn 408: "The Bane is learning faster."
+- **Business model.** Sell guns; **lease the heads**; warrant **by effect**; buy back withdrawn patterns "for resale"; "Against our neighbours it lasts for ever." Every Kin hull is a "mining hull". They hate Orks (an Ork-destroyed League), but sell to everyone.
+- **Standing with others.**
+  - The Imperium: "*neither mutant nor xenos… as kin*" (a 4,000-year ruling; Senatorum 8–3). Mars objects.
+  - The T'au: an ion trade **400 years ago** is the root of all T'au ion weapons. They lease to the T'au.
+  - The Culture: a hull paid; **an open grudge** for Gylfi's making ("Price: that they ask").
+  - The Necrons: refused by Imotekh; they dealt with the marsh and with Szeras.
+- **State in spring 409.** The *Ore-Wolf* is lost and *Price Named* commissioned; *Second Opinion* alive. A third of the debt is paid; two thirds are due "by the spring after next". **Skerry is forfeit.** Ystra is choosing. A forged key to their leases is loose in the Eye.
+
+### 16b. Changes to existing powers
+- **Imperium.**
+  - Penhallow's **ceiling** became the **Imber's Rest Schedule** (signed 9th autumn 408).
+  - **Article VI** fixed the Hollins route at priority Three, and it held.
+  - Vey (**Lord Militant**) buys through the **Quint warrant** (Mother **Adela Quint**), has an **Ork letter of marque** (Zogrod) and works through **sixty colonels** (Tennick at Saltgate).
+  - Imber's Rest has been taken: Governor Pryce is jailed, **400,000** have landed toward a **million**, and Skerry is the Imperium's.
+  - The **Navy** fought the T'au (*Iron Litany* lost 9,000); Captain **Roke** declined to fire the nova cannon and goes before a court in 409.
+  - **Telmarch** is abandoned (2.6 billion moved north; about 400 million lost); its rifle output is gone.
+- **Mars.** Took a Kin coil and former under fiction ("*Recovered Rite*"); Corvina answered "*Not recovered. Made.*" **Legio Cinerum** (*Patience of Iron*, Princeps Quarrie) on the page: 14 engines, 10 left. **Hesper's Anvil** (conductor guild, under the shadow) silent since spring 408. Quarrie predicts a ban on new patterns.
+- **Culture.**
+  - The Conference voted **34–22** to build the Kin a hull (liability "shared… declined to guess").
+  - The *Late Bloomer* holds the **right to certify Kin hulls** and remade Gylfi unasked.
+  - Polished inspects the Imber's Rest lane and was fooled once.
+  - New Minds: ***Arithmetic Is Not A Personality***, ***Second Sight***.
+  - Corrow's core is regrowing.
+- **T'au.**
+  - "Ask the fed" renewed **20–19** (one more year).
+  - The phial theft was solved (Tor'ven on Ka'nai's order).
+  - Mu'sen's hot-cycle ion design is public.
+  - The relief station at Marrow is destroyed, its grain burned.
+  - **First T'au void battle**: *Ten Thousand Mornings* (Kor'el Dal'ryn), the Protector *Seventh Light* and 30 Mantas against a Dominator and two Lunars; the T'au withdrew under fire.
+  - A **19.9-million-tonne** hull designed to slip Article V.
+  - Ka'nai was dosed with the deafener by the Imperium.
+- **Necrons.**
+  - Imotekh: "*The Sautekh possess all things and require nothing*"; no answer from the Silent King for a year.
+  - Szeras sold a living lesser's sliver and bought the depreciation records; under judgement.
+  - The shard: "*Something is waking that is hungry differently. Have you sold it a neighbour, cryptek?*"
+- **Drukhari.** **Commorragh visited** (the Street of Small Mercies, Null City). The Hollow Sun (Ilnathe) traded a forged Kin lease key and 12 inverters to the **forge in the Eye** for a **living map to the Fool's door**. Haemonculi grew the key.
+- **Orks.** **Kaptin Zogrod Many-'Atz** (freebooter, about 30,000 Orks, a kroozer) under Imperial marque on the Cayne flank; grots Snikkit and Wurt; teeth as money; an Ork stall in Commorragh sells a dead Kin gun.
+- **Chaos.** Only the **Dark Mechanicum broker** from the Eye (c19); "The Eye… does not love the Fool either." The fifth power and the guest: untouched.
+- **The swarm ("the Bane" to the Kin).** It learned every new Kin weapon in under a season. It reaches back along fields and cables (the **field-eating lattice**, tuned to the *Point Of Order*'s instrument). It holds against the old rate and goes round "whatever it could not eat at a price it liked". It was at Cayne (inner moon, Secundus), on Imber's Rest's outer moons, and at Telmarch (then west along the coast).
+
+### 16c. Technology added in Book Thirteen
+| Tech | Owner | Notes |
+|---|---|---|
+| **Transmatter inverter** (Revisions A–F) | Kin, sold | Unmakes atomic bonds to grey slurry; violet beam; dark violet crystal of 37 (later 39) facets; 11 lens rings; ranging head. Warranted by effect. 312 withdrawn in the warehouse; 40 C at Imber's Rest; 12 in the Eye |
+| **Leased targeting head**, Clause 4 suspension | Kin | Red lens; one head every 2.5 s; T'au bypass in 8–9 minutes |
+| **Forged lease key** | Haemonculi → the Eye | Lifts any Kin suspension on any Kindred's head; vat-grown from a factor's key and blood |
+| **Cyclic ion cannon** | Kin, sold to T'au | Six discharges in a quarter-second; Mu'sen's hot-cycle variant is public |
+| **Volkite "disintegrator"** | Kin, sold to the Imperium | Mars's licence violated; dead by day 5 at Telmarch |
+| **Weavefield** | Kin | A void shield run backwards; mining domes (10 km), ship fields, a portable anti-ripper screen |
+| **Integrated vs isolated control** | Kin | Integrated control dies to the lattice; isolated drive survives |
+| **Former** (oval coil jig) | Kin → Mars | A coil in 9 days, not a year; wrong once the jacket is hit |
+| **Rendering train** and mass driver | Kin | Spike the ganglia; 40 kg blocks; 4 t bale every 90 s |
+| **Fane and depreciation records** | Kin | Two records per mind; "depreciation"; the *chosen* column (7 in 1,000) |
+| **Living metal sliver** as repair | Necron → Kin | Mended Ystra's cracked read path; she now chooses |
+| **Kin-copied deafener** | Kin → Quint → Navy | Indistinguishable from "analgesic" under Culture inspection |
+| **Field-eating lattice** | The swarm | Organ under the hull plates; eats a field and returns along it |
+| **Titan systems** (Manifold, amniotic tank, containment coil) | Mars | First Titans on the page (c9, c14) |
+| **Living map of the webway** | The forge in the Eye | Must be fed; leads to the Fool's door |
+
+### 16d. Places added in Book Thirteen
+- **Kin:** Ymyr (the Conglomerate's seat; yards; the Thrymr Counting-House); the Thurian Reach (the seam lost by nine days); the *Fair Measure* (21 km Stronghold; the Fane a 200 m sphere at its heart).
+- **Ultima march (Imperial):**
+  - **Lannith**: the Hollins (340 camps; Gall, Sallow field, Fourteenth Ford and the rest); the Lannith plain, cleared.
+  - **Saltgate transit** (the choke point; Tennick's customs house).
+  - **Merren's Reach** (agri-world, inner march).
+  - **Telmarch** (forge world, 3 billion; rift 400 km; Teller Crossing aqueduct): empty.
+  - **Cayne** (the yards; **Cayne Secundus** with its 1,000 km line and Port Varro; the **Ninth Dock** ring on the inner moon).
+  - **Imber's Rest** (9 million; Marrow; the relief station, destroyed) and its moon **Skerry** (nickel, iridium, an unnamed seam).
+  - **Cardo Marr** and **Ossmark** (sources of the labour corps and the 212th); **Kellmark**.
+  - **Hesper's Anvil** (conductor guild, under the shadow, silent).
+- **Terra:** the Hall of Inward Petitions (1,100 floors); the Archive of Settled Questions (12 km down); the Chamber of the Twelve; the Strategium (the Lord Militant's chancery); the Postern of Saint Drusus.
+- **T'au:** the Fio'taun range; the **Ystre sept** (name collides with the Ystre camps and Ystra); Vior'los; the corridor from the rim relay buoy to Marrow (**two jumps** from the nearest sept, **nine jumps** from Lannith).
+- **Necron:** Sekhemet (where Imotekh waited a year); Thekhet's marsh towns (Hut-on-the-Water, **Reed Cross** and eight others); the fourth gallery.
+- **Other:** the *Late Bloomer*'s **torus yard** at a brown dwarf (300 km); **Commorragh**: the Street of Small Mercies, Null City; the **forge in the Eye**; **the Fool's door** (sought).
+
+### 16e. Space battles added (avoid repeating their shapes)
+- **Imber's Rest, 4th day of midwinter 408** (B13 c17). Told as a bridge log with three clocks from a third party's bridge. Sold weapons fire on an evacuation. The seller suspends them head by head and the last beam gets through. One captain declines the shot, and a published enemy improvement guts a Lunar. The decisive act is **switching a weapon off**.
+- **The *Ore-Wolf***, 2nd day of late summer 408 (B13 c6, as a manual entry): a field eaten in 11 s and controls killed along the field. **Reported, not shown.**

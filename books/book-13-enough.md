@@ -1725,9 +1725,7 @@ Eskil the Grimnyr explained it, standing on the iron bridge in his grey robe, wi
 
 The Arkanyst had wanted to know how living metal mended itself. They had asked the Kâhl for leave to try the sliver on the cracked path, in quarantine, behind a field, with a cut-out on the channel that the Grimnyr could pull. The Kâhl had given it. They had laid the sliver against the crack on the seventh night. By the morning a thread of dark silver as fine as a hair had gone into the cracked channel along its whole length and done what the living metal of the lesser does when it finds a wound. It had mended it. The cut-out had not been pulled, because nothing had gone wrong that anyone could see.
 
-"The Kâhl gave leave," said Eskil. "The guild gave leave. I gave leave." He looked at his hands. "Nobody asked her. The Kâhl's consent is not the patient's."
-
-"And she is answering in days," said Eskil. "Not years. Days."
+"The Kâhl gave leave," said Eskil. "The guild gave leave. I gave leave." He looked at his hands. "Nobody asked her. The Kâhl's consent is not the patient's. And she is answering in days." "Not years. Days."
 
 "Is she well?" said Szeras.
 
@@ -1959,7 +1957,7 @@ It was the oldest weapon on the field. Its pattern had come out of the Dark Age 
 
 The gatling blaster opened. Its six barrels, each as long as a Kin lighter, turned and spat, and the front of the grey wall dissolved.
 
-The swarm did not stop. It never stopped. It came on into the fire across the whole width of the delta, and the line opened up on it from end to end. There were the Basilisks behind, the swarmblades in their revetments, a million lasguns, the *Fides Industriae*'s plasma destructor, and the two Warhounds' turbo-lasers. On the Manifold it was all one picture, a grey tide meeting a line of fire, and the line held.
+The swarm did not stop. It never stopped. It came on into the fire across the whole width of the delta, and the line opened up on it from end to end. There were the Basilisks behind, the Baneblades in their revetments, a million lasguns, the *Fides Industriae*'s plasma destructor, and the two Warhounds' turbo-lasers. On the Manifold it was all one picture, a grey tide meeting a line of fire, and the line held.
 
 * * *
 
@@ -1971,7 +1969,7 @@ On the fourth day the inverters stopped working, all along the line, within an h
 
 And the old things went on working.
 
-The volcano cannon went on working. The gatling blaster went on working. The *Fides Industriae*'s plasma destructor, whose pattern was older than the Imperium, went on working. The Basilisks went on working, and the swarmblades' battle cannon, and the heavy bolters, and the lasguns: Telmarch's own make, the Lucius pattern and the Karnak pattern side by side, with Amaury Strell's name on the stock of every hundredth one. They killed the swarm at the rate they had always killed it. That was the old rate. Not fast, not slow. Each lasgun killed about as many each day as it had on the first day, because a lasgun did nothing to the swarm that it had not met a million times, and there was nothing in it to answer. It was still a gun, and the swarm was still made of flesh.
+The volcano cannon went on working. The gatling blaster went on working. The *Fides Industriae*'s plasma destructor, whose pattern was older than the Imperium, went on working. The Basilisks went on working, and the Baneblades' battle cannon, and the heavy bolters, and the lasguns: Telmarch's own make, the Lucius pattern and the Karnak pattern side by side, with Amaury Strell's name on the stock of every hundredth one. They killed the swarm at the rate they had always killed it. That was the old rate. Not fast, not slow. Each lasgun killed about as many each day as it had on the first day, because a lasgun did nothing to the swarm that it had not met a million times, and there was nothing in it to answer. It was still a gun, and the swarm was still made of flesh.
 
 Quarrie felt it before anyone told her. In the Manifold, the line's fire changed colour. The new weapons went dark one by one, like windows in a street at night, and the old ones did not.
 
@@ -2235,7 +2233,7 @@ The station had a shield, a T'au field projector that could stop a Leman Russ sh
 
 The cadre's six Kin cannon were in revetments on the ridge's southern face, below the station, where the Earth caste had dug them in. Their targeting heads were leased from the same people who had made the inverters killing her station. They glowed amber in the dusk. The Schedule said, in Article III.2, that the Kin would not suspend them on Imber's Rest, for any breach whatever. So they fired. They fired for nine minutes at the inverter battery on the ridge, eleven kilometres away, and the Hammerheads' ion discharges went across the valley in rippling blue-white barks. Two inverters on the ridge went up in fire.
 
-Then the Imperial counter-battery fire found the Hammerheads, and the first went up, and the second. And on the ridge to the north thirty-eight inverters went on firing.
+Then the Imperial counter-battery fire found the Hammerheads, and the first went up, and the second. And on the ridge to the north thirty-six inverters went on firing.
 
 Ka'nai was hit at the end of the first hour, by a fragment of the station's own roof when a beam took the wing beside her. She did not feel it at first. Then she was on her back in the snow, and her left side was wet and warm, and a Gue'vesa medic was kneeling over her with a field kit, saying something she could not hear. The medic had a pack of analgesic from the infirmary's new consignment. It was Kin-made, in a smooth grey phial with the anvil mark. She broke the seal and held it to Ka'nai's mouth, and Ka'nai drank it, cold and bitter.
 
@@ -2571,7 +2569,7 @@ Ragna stood.
 
 "And you did."
 
-"I did. In bay forty. The one I didn't show you. I was building a warship in it then, my tenth. I took it apart to make room." The avatar's mouth moved, not quite a smile. "It took ninety days. He's about nine-tenths of what he was, I think. He remembers up to the summer, mostly. He doesn't remember Revision D, or the bunker. He remembers you, and the guild, and Ymyr, and his mother, and a great deal about inverters. He's angry with me." It paused. "We're returning him. As he asked. To his Kindred, and to no one else."
+"I did. In bay forty. The one I didn't show you. I had a warship's frame laid down in it then, against the day the vote went the other way. I took it apart to make room." The avatar's mouth moved, not quite a smile. "It took ninety days. He's about nine-tenths of what he was, I think. He remembers up to the summer, mostly. He doesn't remember Revision D, or the bunker. He remembers you, and the guild, and Ymyr, and his mother, and a great deal about inverters. He's angry with me." It paused. "We're returning him. As he asked. To his Kindred, and to no one else."
 
 * * *
 
@@ -2653,7 +2651,7 @@ The Kâhl looked up at the rings, at the guildmasters. Then at Assay, who was wr
 
 Then she said the other thing.
 
-"And let it be entered that the Kindred of the *Fair Measure* surrenders the concession on the moon of Imber's Rest, forfeit under Article III.4 of the Schedule, to the Imperium of Man. By my act, at the tenth minute of the battle at Imber's Rest. A minute late. Write the minute." She paused. "The Counting-House will have two thirds of its money from somewhere else by the spring after next, or it will have the charter. We will find somewhere. Write that too."
+"And let it be entered that the Kindred of the *Fair Measure* surrenders the concession on the moon of Imber's Rest, forfeit under Article III.4 of the Schedule, to the Imperium of Man. By my act, at the tenth minute of the battle at Imber's Rest. A minute late. Write the minute." She paused. "The Counting-House took the third and gave us until the spring after next for the rest. It will have the two thirds from somewhere else by then, or it will have the charter. We will find somewhere. Write that too."
 
 Assay wrote it.
 
@@ -2679,7 +2677,7 @@ She heard the hall breathe out.
 
 "But the crucible law," she said, "says what is issue. It doesn't say who is Kin. The holder of the charter may enter one issue into the crucible record in her life, of her own place, for her own line. Every holder has that place. My mother used hers for me. I haven't used mine." She looked at the Kâhl. "I'll use it now. I'll enter Gylfi Saur into the Brôkhyr's crucible record as issue of my place. He'll be grown by no Kin hand, but he'll be entered by one. Mine. Then he is Kin because a Kin said so, under our law, in our record, and not because the Culture did. And the Culture's word is worth nothing in it."
 
-"That is your place," she said. "For your own line. If you give it to him, you'll have no child of the crucible, Ragna. Ever."
+"That is your place," said the Kâhl. "For your own line. If you give it to him, you'll have no child of the crucible, Ragna. Ever."
 
 "I know."
 
@@ -2732,7 +2730,7 @@ The arcade was called the Street of Small Mercies, because nothing in it was eit
 
 Ilnathe of the Hollow Sun walked down the middle of it at a leisurely pace, with two Incubi behind her and a slave carrying her parasol, though there was no sun in Commorragh to shade her from. She liked the parasol. It made the buyers think she was frivolous.
 
-It was a good season to be a factor. The hunger was eating the eastern march of the mon-keigh's Imperium, and everyone on the march was buying weapons from everyone else, and wherever two peoples were buying weapons from each other there was a margin. Ilnathe lived in margins. She had lived in them for nine hundred years. She had bought a Navigator once, a long time ago, from a house that had ended, The Navigator had burned out her Warp eye looking at a god, and a Harlequin had got her out of the contract. Ilnathe still thought of it with something like affection. Nobody had ever broken a contract of hers more honestly.
+It was a good season to be a factor. The hunger was eating the eastern march of the mon-keigh's Imperium, and everyone on the march was buying weapons from everyone else, and wherever two peoples were buying weapons from each other there was a margin. Ilnathe lived in margins. She had lived in them for nine hundred years. She had bought a Navigator once, a long time ago, from a house that had ended. The Navigator had burned out her Warp eye looking at a god, and a Harlequin had got her out of the contract. Ilnathe still thought of it with something like affection. Nobody had ever broken a contract of hers more honestly.
 
 * * *
 
